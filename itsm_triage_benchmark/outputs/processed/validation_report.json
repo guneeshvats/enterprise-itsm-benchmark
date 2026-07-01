@@ -1,0 +1,25 @@
+{
+  "total_rows": 37,
+  "missing_required_fields": [],
+  "missing_value_counts": {
+    "short_description": 1,
+    "description": 1,
+    "category": 1,
+    "subcategory": 1,
+    "priority": 1,
+    "impact": 1,
+    "urgency": 1,
+    "assignment_group": 1
+  },
+  "warnings": [
+    "'short_description' has 1 missing/empty values (2.7%)",
+    "'description' has 1 missing/empty values (2.7%)",
+    "'category' has 1 missing/empty values (2.7%)",
+    "'subcategory' has 1 missing/empty values (2.7%)",
+    "'priority' has 1 missing/empty values (2.7%)",
+    "'impact' has 1 missing/empty values (2.7%)",
+    "'urgency' has 1 missing/empty values (2.7%)",
+    "'assignment_group' has 1 missing/empty values (2.7%)"
+  ],
+  "is_valid": true
+}

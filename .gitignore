@@ -1,0 +1,45 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# --- Privacy-sensitive / intermediate pipeline data (never publish) ---
+incident_data_generation_v2/raw_data/
+incident_data_generation_v2/extracted_data/
+incident_data_generation_v2/clustered_data/
+incident_data_generation_v2/standardized_data/
+incident_data_generation_v2/sampled_data/
+incident_data_generation_v2/exploration_data_before_after_Std/
+
+# Pipeline state & intermediate synthetic outputs
+incident_data_generation_v2/synthetic_data/_generation_progress.json
+incident_data_generation_v2/synthetic_data/_fix_log.json
+incident_data_generation_v2/synthetic_data/_synthetic_dataset.json
+incident_data_generation_v2/synthetic_data/_problematic_records.json
+incident_data_generation_v2/synthetic_data/_traceability_report*.json
+incident_data_generation_v2/synthetic_data/_validation_report*.json
+incident_data_generation_v2/synthetic_data/_validation_summary_orig.json
+
+# KB generation progress
+kb_and_relationships/kb_data/_kb_gen_progress.json
+
+# Binary planning docs (markdown versions exist)
+*.docx
+
+# Large agent run outputs (keep sample eval summaries)
+itsm_agentic_benchmark/outputs/agent_results/run_*.json
+
+# IDE
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,15 @@
+Created visualize_standardized.py with 11 professional plots:
+
+#	Plot	Type
+1	Category Distribution	Horizontal bar with counts & %
+2	Top 20 Subcategories	Horizontal bar
+3	Priority Distribution	Donut chart with center total
+4	Top 15 Assignment Groups	Horizontal bar with %
+5	Short Description Char Length	Histogram with mean/median lines & stats box
+6	Impact vs Urgency	Heatmap with counts & %
+7	Version Distribution	Vertical bar
+8	Top 15 Customers	Horizontal bar
+9	Extraction Quality Scores	Color-coded bar (green/orange/red)
+10	Category × Priority	Stacked bar breakdown
+11	Issue Summary Length	Histogram with stats
+All plots have: proper titles, axis labels, count annotations, percentage labels, color coding, and "V2 Pipeline" watermark.

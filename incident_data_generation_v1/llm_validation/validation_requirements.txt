@@ -1,0 +1,14 @@
+# LLM Validation System - Python Dependencies
+# Install with: pip install -r validation_requirements.txt
+
+# LLM APIs
+openai>=1.0.0
+anthropic>=0.18.0
+google-generativeai>=0.3.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Optional: For loading .env files
+python-dotenv>=1.0.0

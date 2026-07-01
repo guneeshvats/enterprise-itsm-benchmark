@@ -1,0 +1,32 @@
+{
+  "validation_date": "2026-04-30T01:14:15.905984",
+  "total_records": 1000,
+  "rule_based": {
+    "average_score": 96.4,
+    "median_score": 95.0,
+    "min_score": 85,
+    "max_score": 100,
+    "pass_count": 1000,
+    "fixable_count": 0,
+    "regenerate_count": 0,
+    "pass_rate": 100.0
+  },
+  "llm_judge": {
+    "records_evaluated": 1000,
+    "average_score": 7.38,
+    "median_score": 7.45,
+    "model": "gpt-5.2"
+  },
+  "traceability": {
+    "records_checked": 1000,
+    "clean": 32,
+    "low_risk": 334,
+    "medium_risk": 462,
+    "high_risk": 172,
+    "clean_rate": 3.2
+  },
+  "problematic": {
+    "total_fixable": 0,
+    "total_regenerate": 0
+  }
+}

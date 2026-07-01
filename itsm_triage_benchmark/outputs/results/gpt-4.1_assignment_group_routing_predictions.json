@@ -1,0 +1,428 @@
+[
+  {
+    "incident_number": "SINC0000001",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Application Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Application Support\"}",
+    "parsed_output": {
+      "assignment_group": "Application Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000002",
+    "difficulty": "medium",
+    "ground_truth": {
+      "assignment_group": "Database Administration"
+    },
+    "raw_response": "{\"assignment_group\": \"Database Administration\"}",
+    "parsed_output": {
+      "assignment_group": "Database Administration"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000003",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Application Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Application Support\"}",
+    "parsed_output": {
+      "assignment_group": "Application Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000004",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Service Desk"
+    },
+    "raw_response": "{\"assignment_group\": \"Server Operations\"}",
+    "parsed_output": {
+      "assignment_group": "Server Operations"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000005",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Facilities"
+    },
+    "raw_response": "{\"assignment_group\": \"Facilities\"}",
+    "parsed_output": {
+      "assignment_group": "Facilities"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000006",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Service Desk"
+    },
+    "raw_response": "{\"assignment_group\": Desktop Support}",
+    "parsed_output": null,
+    "error": " | JSON parse failed"
+  },
+  {
+    "incident_number": "SINC0000007",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Application Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Application Support\"}",
+    "parsed_output": {
+      "assignment_group": "Application Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000008",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "CRM Support"
+    },
+    "raw_response": "{\"assignment_group\": \"CRM Support\"}",
+    "parsed_output": {
+      "assignment_group": "CRM Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000010",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Service Desk"
+    },
+    "raw_response": "{\"assignment_group\": Security Operations}",
+    "parsed_output": null,
+    "error": " | JSON parse failed"
+  },
+  {
+    "incident_number": "SINC0000011",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Network Operations"
+    },
+    "raw_response": "{\"assignment_group\": \"Server Operations\"}",
+    "parsed_output": {
+      "assignment_group": "Server Operations"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000012",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Application Support"
+    },
+    "raw_response": "{\"assignment_group\": \"CRM Support\"}",
+    "parsed_output": {
+      "assignment_group": "CRM Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000013",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Service Desk"
+    },
+    "raw_response": "{\"assignment_group\": \"Application Support\"}",
+    "parsed_output": {
+      "assignment_group": "Application Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000014",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Service Desk"
+    },
+    "raw_response": "{\"assignment_group\": \"Application Support\"}",
+    "parsed_output": {
+      "assignment_group": "Application Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000015",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Network Operations"
+    },
+    "raw_response": "{\"assignment_group\": \"Network Operations\"}",
+    "parsed_output": {
+      "assignment_group": "Network Operations"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000016",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Desktop Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Hardware Support\"}",
+    "parsed_output": {
+      "assignment_group": "Hardware Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000017",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Service Desk"
+    },
+    "raw_response": "{\"assignment_group\": \"Email Support\"}",
+    "parsed_output": {
+      "assignment_group": "Email Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000018",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Email Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Email Support\"}",
+    "parsed_output": {
+      "assignment_group": "Email Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000019",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Desktop Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Hardware Support\"}",
+    "parsed_output": {
+      "assignment_group": "Hardware Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000020",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Application Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Application Support\"}",
+    "parsed_output": {
+      "assignment_group": "Application Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000021",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Network Operations"
+    },
+    "raw_response": "{\"assignment_group\": \"Network Operations\"}",
+    "parsed_output": {
+      "assignment_group": "Network Operations"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000022",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Security Operations"
+    },
+    "raw_response": "{\"assignment_group\": \"Security Operations\"}",
+    "parsed_output": {
+      "assignment_group": "Security Operations"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000023",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Desktop Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Hardware Support\"}",
+    "parsed_output": {
+      "assignment_group": "Hardware Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000024",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Service Desk"
+    },
+    "raw_response": "{\"assignment_group\": \"Security Operations\"}",
+    "parsed_output": {
+      "assignment_group": "Security Operations"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000025",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Service Desk"
+    },
+    "raw_response": "{\"assignment_group\": \"CRM Support\"}",
+    "parsed_output": {
+      "assignment_group": "CRM Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000026",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Email Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Email Support\"}",
+    "parsed_output": {
+      "assignment_group": "Email Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000027",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Email Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Email Support\"}",
+    "parsed_output": {
+      "assignment_group": "Email Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000028",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Facilities"
+    },
+    "raw_response": "{\"assignment_group\": \"Facilities\"}",
+    "parsed_output": {
+      "assignment_group": "Facilities"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000029",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Desktop Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Hardware Support\"}",
+    "parsed_output": {
+      "assignment_group": "Hardware Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000030",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "CRM Support"
+    },
+    "raw_response": "{\"assignment_group\": \"CRM Support\"}",
+    "parsed_output": {
+      "assignment_group": "CRM Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000031",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Desktop Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Hardware Support\"}",
+    "parsed_output": {
+      "assignment_group": "Hardware Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000032",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "CRM Support"
+    },
+    "raw_response": "{\"assignment_group\": \"CRM Support\"}",
+    "parsed_output": {
+      "assignment_group": "CRM Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000033",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Network Operations"
+    },
+    "raw_response": "{\"assignment_group\": \"Network Operations\"}",
+    "parsed_output": {
+      "assignment_group": "Network Operations"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000034",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Security Operations"
+    },
+    "raw_response": "{\"assignment_group\": \"Security Operations\"}",
+    "parsed_output": {
+      "assignment_group": "Security Operations"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000035",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Security Operations"
+    },
+    "raw_response": "{\"assignment_group\": Security Operations}",
+    "parsed_output": null,
+    "error": " | JSON parse failed"
+  },
+  {
+    "incident_number": "SINC0000036",
+    "difficulty": "easy",
+    "ground_truth": {
+      "assignment_group": "Hardware Support"
+    },
+    "raw_response": "{\"assignment_group\": \"Hardware Support\"}",
+    "parsed_output": {
+      "assignment_group": "Hardware Support"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000037",
+    "difficulty": "medium",
+    "ground_truth": {
+      "assignment_group": "Server Operations"
+    },
+    "raw_response": "{\"assignment_group\": \"Server Operations\"}",
+    "parsed_output": {
+      "assignment_group": "Server Operations"
+    },
+    "error": null
+  }
+]

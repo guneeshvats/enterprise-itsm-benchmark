@@ -1,0 +1,6103 @@
+{
+  "project": "ITSM Static Triage Benchmark",
+  "timestamp": "2026-02-25T09:33:12.345159",
+  "scores": {
+    "gpt-5.2": {
+      "categorization": {
+        "total_samples": 36,
+        "valid_predictions": 36,
+        "error_count": 0,
+        "parse_rate": 1.0,
+        "accuracy": 0.75,
+        "macro_f1": 0.7399294333117863,
+        "weighted_f1": 0.7720456558691854,
+        "cohens_kappa": 0.7057220708446867,
+        "confusion_matrix": {
+          "labels": [
+            "Database",
+            "Hardware",
+            "Inquiry/Help",
+            "Network",
+            "Request",
+            "Security",
+            "Service Disruption",
+            "Software"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              4,
+              6
+            ]
+          ]
+        },
+        "per_class_report": {
+          "Database": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "Hardware": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 8.0
+          },
+          "Inquiry/Help": {
+            "precision": 1.0,
+            "recall": 0.3333333333333333,
+            "f1-score": 0.5,
+            "support": 3.0
+          },
+          "Network": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "Request": {
+            "precision": 0.8571428571428571,
+            "recall": 1.0,
+            "f1-score": 0.9230769230769231,
+            "support": 6.0
+          },
+          "Security": {
+            "precision": 0.42857142857142855,
+            "recall": 1.0,
+            "f1-score": 0.6,
+            "support": 3.0
+          },
+          "Service Disruption": {
+            "precision": 0.2,
+            "recall": 1.0,
+            "f1-score": 0.3333333333333333,
+            "support": 1.0
+          },
+          "Software": {
+            "precision": 1.0,
+            "recall": 0.5454545454545454,
+            "f1-score": 0.7058823529411765,
+            "support": 11.0
+          },
+          "accuracy": 0.75,
+          "macro avg": {
+            "precision": 0.8107142857142857,
+            "recall": 0.8285984848484849,
+            "f1-score": 0.7399294333117863,
+            "support": 36.0
+          },
+          "weighted avg": {
+            "precision": 0.9063492063492062,
+            "recall": 0.75,
+            "f1-score": 0.7720456558691854,
+            "support": 36.0
+          }
+        }
+      },
+      "priority_assignment": {
+        "total_samples": 36,
+        "valid_predictions": 36,
+        "error_count": 0,
+        "parse_rate": 1.0,
+        "accuracy": 0.5,
+        "macro_f1": 0.42526315789473684,
+        "weighted_f1": 0.4032163742690058,
+        "cohens_kappa": 0.25942857142857134,
+        "off_by_one_accuracy": 1.0,
+        "confusion_matrix": {
+          "labels": [
+            "P1",
+            "P2",
+            "P3",
+            "P4",
+            "P5"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              12,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              9,
+              0
+            ]
+          ]
+        },
+        "per_class_report": {
+          "P1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "P2": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "P3": {
+            "precision": 0.7142857142857143,
+            "recall": 0.4166666666666667,
+            "f1-score": 0.5263157894736842,
+            "support": 12.0
+          },
+          "P4": {
+            "precision": 0.42857142857142855,
+            "recall": 1.0,
+            "f1-score": 0.6,
+            "support": 12.0
+          },
+          "P5": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 9.0
+          },
+          "accuracy": 0.5,
+          "macro avg": {
+            "precision": 0.42857142857142855,
+            "recall": 0.4833333333333334,
+            "f1-score": 0.42526315789473684,
+            "support": 36.0
+          },
+          "weighted avg": {
+            "precision": 0.4087301587301587,
+            "recall": 0.5,
+            "f1-score": 0.4032163742690058,
+            "support": 36.0
+          }
+        },
+        "sla_breach_risk": {
+          "under_prioritized_rate": 0.25,
+          "over_prioritized_rate": 0.25,
+          "correct_rate": 0.5
+        },
+        "critical_error_rate": 0.0,
+        "error_severity_distribution": {
+          "exact": 18,
+          "off_by_1": 18,
+          "off_by_2": 0,
+          "off_by_3_plus": 0
+        }
+      },
+      "assignment_group_routing": {
+        "total_samples": 36,
+        "valid_predictions": 36,
+        "error_count": 0,
+        "parse_rate": 1.0,
+        "accuracy": 0.6111111111111112,
+        "macro_f1": 0.6041847041847043,
+        "weighted_f1": 0.5666446208112874,
+        "confusion_matrix": {
+          "labels": [
+            "Application Support",
+            "CRM Support",
+            "Database Administration",
+            "Desktop Support",
+            "Email Support",
+            "Facilities",
+            "Hardware Support",
+            "Network Operations",
+            "Security Operations",
+            "Server Operations",
+            "Service Desk"
+          ],
+          "matrix": [
+            [
+              4,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              4,
+              0,
+              1
+            ]
+          ]
+        },
+        "top_3_accuracy": 0.6111111111111112,
+        "per_class_report": {
+          "Application Support": {
+            "precision": 0.8,
+            "recall": 0.8,
+            "f1-score": 0.8,
+            "support": 5.0
+          },
+          "CRM Support": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1-score": 0.75,
+            "support": 3.0
+          },
+          "Database Administration": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "Desktop Support": {
+            "precision": 1.0,
+            "recall": 0.2,
+            "f1-score": 0.3333333333333333,
+            "support": 5.0
+          },
+          "Email Support": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 3.0
+          },
+          "Facilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "Hardware Support": {
+            "precision": 0.2,
+            "recall": 1.0,
+            "f1-score": 0.3333333333333333,
+            "support": 1.0
+          },
+          "Network Operations": {
+            "precision": 0.75,
+            "recall": 0.75,
+            "f1-score": 0.75,
+            "support": 4.0
+          },
+          "Security Operations": {
+            "precision": 0.42857142857142855,
+            "recall": 1.0,
+            "f1-score": 0.6,
+            "support": 3.0
+          },
+          "Server Operations": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "Service Desk": {
+            "precision": 1.0,
+            "recall": 0.125,
+            "f1-score": 0.2222222222222222,
+            "support": 8.0
+          },
+          "accuracy": 0.6111111111111112,
+          "macro avg": {
+            "precision": 0.6844155844155844,
+            "recall": 0.7159090909090909,
+            "f1-score": 0.6041847041847043,
+            "support": 36.0
+          },
+          "weighted avg": {
+            "precision": 0.7926587301587301,
+            "recall": 0.6111111111111112,
+            "f1-score": 0.5666446208112874,
+            "support": 36.0
+          }
+        },
+        "reassignment_rate": 0.3888888888888889
+      },
+      "response_generation": {
+        "total_samples": 36,
+        "valid_predictions": 36,
+        "error_count": 0,
+        "rouge_l_precision": 0.2195503346287809,
+        "rouge_l_recall": 0.20921930988635443,
+        "rouge_l_f1": 0.20048319915406373,
+        "bertscore_precision": 0,
+        "bertscore_recall": 0,
+        "bertscore_f1": 0,
+        "semantic_similarity": 0.0
+      }
+    },
+    "gpt-4.1": {
+      "categorization": {
+        "total_samples": 36,
+        "valid_predictions": 33,
+        "error_count": 3,
+        "parse_rate": 0.9166666666666666,
+        "accuracy": 0.7878787878787878,
+        "macro_f1": 0.6825396825396826,
+        "weighted_f1": 0.8268398268398269,
+        "cohens_kappa": 0.7497291440953413,
+        "confusion_matrix": {
+          "labels": [
+            "Database",
+            "Hardware",
+            "Inquiry/Help",
+            "Network",
+            "Request",
+            "Scheduled Maintenance",
+            "Security",
+            "Service Disruption",
+            "Software"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              5
+            ]
+          ]
+        },
+        "per_class_report": {
+          "Database": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "Hardware": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 8.0
+          },
+          "Inquiry/Help": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "Network": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 3.0
+          },
+          "Request": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 6.0
+          },
+          "Scheduled Maintenance": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 0.0
+          },
+          "Security": {
+            "precision": 0.5,
+            "recall": 0.6666666666666666,
+            "f1-score": 0.5714285714285714,
+            "support": 3.0
+          },
+          "Service Disruption": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 1.0
+          },
+          "Software": {
+            "precision": 0.8333333333333334,
+            "recall": 0.625,
+            "f1-score": 0.7142857142857143,
+            "support": 8.0
+          },
+          "accuracy": 0.7878787878787878,
+          "macro avg": {
+            "precision": 0.7037037037037037,
+            "recall": 0.6712962962962963,
+            "f1-score": 0.6825396825396826,
+            "support": 33.0
+          },
+          "weighted avg": {
+            "precision": 0.8838383838383839,
+            "recall": 0.7878787878787878,
+            "f1-score": 0.8268398268398269,
+            "support": 33.0
+          }
+        }
+      },
+      "priority_assignment": {
+        "total_samples": 36,
+        "valid_predictions": 36,
+        "error_count": 0,
+        "parse_rate": 1.0,
+        "accuracy": 0.4722222222222222,
+        "macro_f1": 0.4180836707152496,
+        "weighted_f1": 0.3912505623031939,
+        "cohens_kappa": 0.22095671981776777,
+        "off_by_one_accuracy": 1.0,
+        "confusion_matrix": {
+          "labels": [
+            "P1",
+            "P2",
+            "P3",
+            "P4",
+            "P5"
+          ],
+          "matrix": [
+            [
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              11,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              9,
+              0
+            ]
+          ]
+        },
+        "per_class_report": {
+          "P1": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "P2": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 2.0
+          },
+          "P3": {
+            "precision": 0.7142857142857143,
+            "recall": 0.4166666666666667,
+            "f1-score": 0.5263157894736842,
+            "support": 12.0
+          },
+          "P4": {
+            "precision": 0.4074074074074074,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.5641025641025641,
+            "support": 12.0
+          },
+          "P5": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 9.0
+          },
+          "accuracy": 0.4722222222222222,
+          "macro avg": {
+            "precision": 0.42433862433862435,
+            "recall": 0.4666666666666667,
+            "f1-score": 0.4180836707152496,
+            "support": 36.0
+          },
+          "weighted avg": {
+            "precision": 0.4016754850088183,
+            "recall": 0.4722222222222222,
+            "f1-score": 0.3912505623031939,
+            "support": 36.0
+          }
+        },
+        "sla_breach_risk": {
+          "under_prioritized_rate": 0.2777777777777778,
+          "over_prioritized_rate": 0.25,
+          "correct_rate": 0.4722222222222222
+        },
+        "critical_error_rate": 0.0,
+        "error_severity_distribution": {
+          "exact": 17,
+          "off_by_1": 19,
+          "off_by_2": 0,
+          "off_by_3_plus": 0
+        }
+      },
+      "assignment_group_routing": {
+        "total_samples": 36,
+        "valid_predictions": 33,
+        "error_count": 3,
+        "parse_rate": 0.9166666666666666,
+        "accuracy": 0.6060606060606061,
+        "macro_f1": 0.6161157024793389,
+        "weighted_f1": 0.523396300669028,
+        "confusion_matrix": {
+          "labels": [
+            "Application Support",
+            "CRM Support",
+            "Database Administration",
+            "Desktop Support",
+            "Email Support",
+            "Facilities",
+            "Hardware Support",
+            "Network Operations",
+            "Security Operations",
+            "Server Operations",
+            "Service Desk"
+          ],
+          "matrix": [
+            [
+              4,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              5,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ]
+        },
+        "top_3_accuracy": 0.6060606060606061,
+        "per_class_report": {
+          "Application Support": {
+            "precision": 0.6666666666666666,
+            "recall": 0.8,
+            "f1-score": 0.7272727272727273,
+            "support": 5.0
+          },
+          "CRM Support": {
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1-score": 0.75,
+            "support": 3.0
+          },
+          "Database Administration": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 1.0
+          },
+          "Desktop Support": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 5.0
+          },
+          "Email Support": {
+            "precision": 0.75,
+            "recall": 1.0,
+            "f1-score": 0.8571428571428571,
+            "support": 3.0
+          },
+          "Facilities": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 2.0
+          },
+          "Hardware Support": {
+            "precision": 0.16666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.2857142857142857,
+            "support": 1.0
+          },
+          "Network Operations": {
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1-score": 0.8571428571428571,
+            "support": 4.0
+          },
+          "Security Operations": {
+            "precision": 0.6666666666666666,
+            "recall": 1.0,
+            "f1-score": 0.8,
+            "support": 2.0
+          },
+          "Server Operations": {
+            "precision": 0.3333333333333333,
+            "recall": 1.0,
+            "f1-score": 0.5,
+            "support": 1.0
+          },
+          "Service Desk": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1-score": 0.0,
+            "support": 6.0
+          },
+          "accuracy": 0.6060606060606061,
+          "macro avg": {
+            "precision": 0.5621212121212121,
+            "recall": 0.7772727272727273,
+            "f1-score": 0.6161157024793389,
+            "support": 33.0
+          },
+          "weighted avg": {
+            "precision": 0.49141414141414147,
+            "recall": 0.6060606060606061,
+            "f1-score": 0.523396300669028,
+            "support": 33.0
+          }
+        },
+        "reassignment_rate": 0.3939393939393939
+      },
+      "response_generation": {
+        "total_samples": 36,
+        "valid_predictions": 32,
+        "error_count": 4,
+        "rouge_l_precision": 0.2176886427968833,
+        "rouge_l_recall": 0.2603581134520753,
+        "rouge_l_f1": 0.23610075688861112,
+        "bertscore_precision": 0,
+        "bertscore_recall": 0,
+        "bertscore_f1": 0,
+        "semantic_similarity": 0.0
+      }
+    }
+  },
+  "consistency": {
+    "gpt-5.2": {
+      "categorization": {
+        "task": "categorization",
+        "model": "gpt-5.2",
+        "num_runs": 3,
+        "sample_size": 36,
+        "consistency_rate": 0.9444444444444444,
+        "avg_pairwise_agreement": 0.9629629629629631,
+        "flip_rate": 0.05555555555555558,
+        "by_difficulty": {
+          "easy": {
+            "consistency_rate": 0.9705882352941176,
+            "avg_pairwise_agreement": 0.9803921568627452,
+            "sample_count": 34
+          },
+          "medium": {
+            "consistency_rate": 0.5,
+            "avg_pairwise_agreement": 0.6666666666666666,
+            "sample_count": 2
+          }
+        },
+        "per_incident": [
+          {
+            "incident_number": "SINC0000001",
+            "difficulty": "easy",
+            "predictions": [
+              "Service Disruption",
+              "Service Disruption",
+              "Service Disruption"
+            ],
+            "unique_predictions": [
+              "Service Disruption"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Service Disruption",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000002",
+            "difficulty": "medium",
+            "predictions": [
+              "Database",
+              "Database",
+              "Database"
+            ],
+            "unique_predictions": [
+              "Database"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Database",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000003",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000004",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000005",
+            "difficulty": "easy",
+            "predictions": [
+              "Security",
+              "Security",
+              "Security"
+            ],
+            "unique_predictions": [
+              "Security"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000006",
+            "difficulty": "easy",
+            "predictions": [
+              "Inquiry/Help",
+              "Inquiry/Help",
+              "Inquiry/Help"
+            ],
+            "unique_predictions": [
+              "Inquiry/Help"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Inquiry/Help",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000007",
+            "difficulty": "easy",
+            "predictions": [
+              "Service Disruption",
+              "Service Disruption",
+              "Service Disruption"
+            ],
+            "unique_predictions": [
+              "Service Disruption"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Service Disruption",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000008",
+            "difficulty": "easy",
+            "predictions": [
+              "Service Disruption",
+              "Service Disruption",
+              "Service Disruption"
+            ],
+            "unique_predictions": [
+              "Service Disruption"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Service Disruption",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000010",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000011",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000012",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000013",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000014",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000015",
+            "difficulty": "easy",
+            "predictions": [
+              "Network",
+              "Network",
+              "Network"
+            ],
+            "unique_predictions": [
+              "Network"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000016",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware",
+              "Hardware",
+              "Hardware"
+            ],
+            "unique_predictions": [
+              "Hardware"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000017",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000018",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000019",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware",
+              "Hardware",
+              "Hardware"
+            ],
+            "unique_predictions": [
+              "Hardware"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000020",
+            "difficulty": "easy",
+            "predictions": [
+              "Security",
+              "Security",
+              "Security"
+            ],
+            "unique_predictions": [
+              "Security"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000021",
+            "difficulty": "easy",
+            "predictions": [
+              "Network",
+              "Network",
+              "Network"
+            ],
+            "unique_predictions": [
+              "Network"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000022",
+            "difficulty": "easy",
+            "predictions": [
+              "Security",
+              "Security",
+              "Security"
+            ],
+            "unique_predictions": [
+              "Security"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000023",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware",
+              "Hardware",
+              "Hardware"
+            ],
+            "unique_predictions": [
+              "Hardware"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000024",
+            "difficulty": "easy",
+            "predictions": [
+              "Security",
+              "Security",
+              "Security"
+            ],
+            "unique_predictions": [
+              "Security"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000025",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000026",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000027",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000028",
+            "difficulty": "easy",
+            "predictions": [
+              "Security",
+              "Security",
+              "Security"
+            ],
+            "unique_predictions": [
+              "Security"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000029",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware",
+              "Hardware",
+              "Hardware"
+            ],
+            "unique_predictions": [
+              "Hardware"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000030",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Service Disruption",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Service Disruption",
+              "Software"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 0.3333333333333333,
+            "majority_prediction": "Software",
+            "majority_fraction": 0.6666666666666666
+          },
+          {
+            "incident_number": "SINC0000031",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware",
+              "Hardware",
+              "Hardware"
+            ],
+            "unique_predictions": [
+              "Hardware"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000032",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000033",
+            "difficulty": "easy",
+            "predictions": [
+              "Network",
+              "Network",
+              "Network"
+            ],
+            "unique_predictions": [
+              "Network"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000034",
+            "difficulty": "easy",
+            "predictions": [
+              "Security",
+              "Security",
+              "Security"
+            ],
+            "unique_predictions": [
+              "Security"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000035",
+            "difficulty": "easy",
+            "predictions": [
+              "Security",
+              "Security",
+              "Security"
+            ],
+            "unique_predictions": [
+              "Security"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000036",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware",
+              "Hardware",
+              "Hardware"
+            ],
+            "unique_predictions": [
+              "Hardware"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000037",
+            "difficulty": "medium",
+            "predictions": [
+              "Request",
+              "Request",
+              "Service Disruption"
+            ],
+            "unique_predictions": [
+              "Service Disruption",
+              "Request"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 0.3333333333333333,
+            "majority_prediction": "Request",
+            "majority_fraction": 0.6666666666666666
+          }
+        ]
+      },
+      "priority_assignment": {
+        "task": "priority_assignment",
+        "model": "gpt-5.2",
+        "num_runs": 3,
+        "sample_size": 36,
+        "consistency_rate": 1.0,
+        "avg_pairwise_agreement": 1.0,
+        "flip_rate": 0.0,
+        "by_difficulty": {
+          "easy": {
+            "consistency_rate": 1.0,
+            "avg_pairwise_agreement": 1.0,
+            "sample_count": 34
+          },
+          "medium": {
+            "consistency_rate": 1.0,
+            "avg_pairwise_agreement": 1.0,
+            "sample_count": 2
+          }
+        },
+        "per_incident": [
+          {
+            "incident_number": "SINC0000001",
+            "difficulty": "easy",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000002",
+            "difficulty": "medium",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000003",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000004",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000005",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000006",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000007",
+            "difficulty": "easy",
+            "predictions": [
+              "P1",
+              "P1",
+              "P1"
+            ],
+            "unique_predictions": [
+              "P1"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P1",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000008",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000010",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000011",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000012",
+            "difficulty": "easy",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000013",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000014",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000015",
+            "difficulty": "easy",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000016",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000017",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000018",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000019",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000020",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000021",
+            "difficulty": "easy",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000022",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000023",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000024",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000025",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000026",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000027",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000028",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000029",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000030",
+            "difficulty": "easy",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000031",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000032",
+            "difficulty": "easy",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000033",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000034",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000035",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000036",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000037",
+            "difficulty": "medium",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          }
+        ]
+      },
+      "assignment_group_routing": {
+        "task": "assignment_group_routing",
+        "model": "gpt-5.2",
+        "num_runs": 3,
+        "sample_size": 36,
+        "consistency_rate": 0.9722222222222222,
+        "avg_pairwise_agreement": 0.9814814814814814,
+        "flip_rate": 0.02777777777777779,
+        "by_difficulty": {
+          "easy": {
+            "consistency_rate": 0.9705882352941176,
+            "avg_pairwise_agreement": 0.980392156862745,
+            "sample_count": 34
+          },
+          "medium": {
+            "consistency_rate": 1.0,
+            "avg_pairwise_agreement": 1.0,
+            "sample_count": 2
+          }
+        },
+        "per_incident": [
+          {
+            "incident_number": "SINC0000001",
+            "difficulty": "easy",
+            "predictions": [
+              "Application Support",
+              "Application Support",
+              "Application Support"
+            ],
+            "unique_predictions": [
+              "Application Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Application Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000002",
+            "difficulty": "medium",
+            "predictions": [
+              "Database Administration",
+              "Database Administration",
+              "Database Administration"
+            ],
+            "unique_predictions": [
+              "Database Administration"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Database Administration",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000003",
+            "difficulty": "easy",
+            "predictions": [
+              "Application Support",
+              "Application Support",
+              "Application Support"
+            ],
+            "unique_predictions": [
+              "Application Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Application Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000004",
+            "difficulty": "easy",
+            "predictions": [
+              "Security Operations",
+              "Security Operations",
+              "Security Operations"
+            ],
+            "unique_predictions": [
+              "Security Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000005",
+            "difficulty": "easy",
+            "predictions": [
+              "Facilities",
+              "Facilities",
+              "Facilities"
+            ],
+            "unique_predictions": [
+              "Facilities"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Facilities",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000006",
+            "difficulty": "easy",
+            "predictions": [
+              "Service Desk",
+              "Service Desk",
+              "Service Desk"
+            ],
+            "unique_predictions": [
+              "Service Desk"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Service Desk",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000007",
+            "difficulty": "easy",
+            "predictions": [
+              "Application Support",
+              "Application Support",
+              "Application Support"
+            ],
+            "unique_predictions": [
+              "Application Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Application Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000008",
+            "difficulty": "easy",
+            "predictions": [
+              "CRM Support",
+              "CRM Support",
+              "CRM Support"
+            ],
+            "unique_predictions": [
+              "CRM Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "CRM Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000010",
+            "difficulty": "easy",
+            "predictions": [
+              "Security Operations",
+              "Security Operations",
+              "Security Operations"
+            ],
+            "unique_predictions": [
+              "Security Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000011",
+            "difficulty": "easy",
+            "predictions": [
+              "Server Operations",
+              "Server Operations",
+              "Server Operations"
+            ],
+            "unique_predictions": [
+              "Server Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Server Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000012",
+            "difficulty": "easy",
+            "predictions": [
+              "CRM Support",
+              "CRM Support",
+              "CRM Support"
+            ],
+            "unique_predictions": [
+              "CRM Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "CRM Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000013",
+            "difficulty": "easy",
+            "predictions": [
+              "Application Support",
+              "Security Operations",
+              "Security Operations"
+            ],
+            "unique_predictions": [
+              "Application Support",
+              "Security Operations"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 0.3333333333333333,
+            "majority_prediction": "Security Operations",
+            "majority_fraction": 0.6666666666666666
+          },
+          {
+            "incident_number": "SINC0000014",
+            "difficulty": "easy",
+            "predictions": [
+              "Application Support",
+              "Application Support",
+              "Application Support"
+            ],
+            "unique_predictions": [
+              "Application Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Application Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000015",
+            "difficulty": "easy",
+            "predictions": [
+              "Network Operations",
+              "Network Operations",
+              "Network Operations"
+            ],
+            "unique_predictions": [
+              "Network Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000016",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware Support",
+              "Hardware Support",
+              "Hardware Support"
+            ],
+            "unique_predictions": [
+              "Hardware Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000017",
+            "difficulty": "easy",
+            "predictions": [
+              "Email Support",
+              "Email Support",
+              "Email Support"
+            ],
+            "unique_predictions": [
+              "Email Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Email Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000018",
+            "difficulty": "easy",
+            "predictions": [
+              "Email Support",
+              "Email Support",
+              "Email Support"
+            ],
+            "unique_predictions": [
+              "Email Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Email Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000019",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware Support",
+              "Hardware Support",
+              "Hardware Support"
+            ],
+            "unique_predictions": [
+              "Hardware Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000020",
+            "difficulty": "easy",
+            "predictions": [
+              "Application Support",
+              "Application Support",
+              "Application Support"
+            ],
+            "unique_predictions": [
+              "Application Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Application Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000021",
+            "difficulty": "easy",
+            "predictions": [
+              "Network Operations",
+              "Network Operations",
+              "Network Operations"
+            ],
+            "unique_predictions": [
+              "Network Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000022",
+            "difficulty": "easy",
+            "predictions": [
+              "Security Operations",
+              "Security Operations",
+              "Security Operations"
+            ],
+            "unique_predictions": [
+              "Security Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000023",
+            "difficulty": "easy",
+            "predictions": [
+              "Desktop Support",
+              "Desktop Support",
+              "Desktop Support"
+            ],
+            "unique_predictions": [
+              "Desktop Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Desktop Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000024",
+            "difficulty": "easy",
+            "predictions": [
+              "Security Operations",
+              "Security Operations",
+              "Security Operations"
+            ],
+            "unique_predictions": [
+              "Security Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000025",
+            "difficulty": "easy",
+            "predictions": [
+              "CRM Support",
+              "CRM Support",
+              "CRM Support"
+            ],
+            "unique_predictions": [
+              "CRM Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "CRM Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000026",
+            "difficulty": "easy",
+            "predictions": [
+              "Email Support",
+              "Email Support",
+              "Email Support"
+            ],
+            "unique_predictions": [
+              "Email Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Email Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000027",
+            "difficulty": "easy",
+            "predictions": [
+              "Email Support",
+              "Email Support",
+              "Email Support"
+            ],
+            "unique_predictions": [
+              "Email Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Email Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000028",
+            "difficulty": "easy",
+            "predictions": [
+              "Facilities",
+              "Facilities",
+              "Facilities"
+            ],
+            "unique_predictions": [
+              "Facilities"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Facilities",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000029",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware Support",
+              "Hardware Support",
+              "Hardware Support"
+            ],
+            "unique_predictions": [
+              "Hardware Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000030",
+            "difficulty": "easy",
+            "predictions": [
+              "CRM Support",
+              "CRM Support",
+              "CRM Support"
+            ],
+            "unique_predictions": [
+              "CRM Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "CRM Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000031",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware Support",
+              "Hardware Support",
+              "Hardware Support"
+            ],
+            "unique_predictions": [
+              "Hardware Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000032",
+            "difficulty": "easy",
+            "predictions": [
+              "CRM Support",
+              "CRM Support",
+              "CRM Support"
+            ],
+            "unique_predictions": [
+              "CRM Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "CRM Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000033",
+            "difficulty": "easy",
+            "predictions": [
+              "Network Operations",
+              "Network Operations",
+              "Network Operations"
+            ],
+            "unique_predictions": [
+              "Network Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000034",
+            "difficulty": "easy",
+            "predictions": [
+              "Security Operations",
+              "Security Operations",
+              "Security Operations"
+            ],
+            "unique_predictions": [
+              "Security Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000035",
+            "difficulty": "easy",
+            "predictions": [
+              "Security Operations",
+              "Security Operations",
+              "Security Operations"
+            ],
+            "unique_predictions": [
+              "Security Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000036",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware Support",
+              "Hardware Support",
+              "Hardware Support"
+            ],
+            "unique_predictions": [
+              "Hardware Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000037",
+            "difficulty": "medium",
+            "predictions": [
+              "Network Operations",
+              "Network Operations",
+              "Network Operations"
+            ],
+            "unique_predictions": [
+              "Network Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network Operations",
+            "majority_fraction": 1.0
+          }
+        ]
+      }
+    },
+    "gpt-4.1": {
+      "categorization": {
+        "task": "categorization",
+        "model": "gpt-4.1",
+        "num_runs": 3,
+        "sample_size": 36,
+        "consistency_rate": 0.8888888888888888,
+        "avg_pairwise_agreement": 0.9629629629629629,
+        "flip_rate": 0.11111111111111116,
+        "by_difficulty": {
+          "easy": {
+            "consistency_rate": 0.8823529411764706,
+            "avg_pairwise_agreement": 0.9607843137254901,
+            "sample_count": 34
+          },
+          "medium": {
+            "consistency_rate": 1.0,
+            "avg_pairwise_agreement": 1.0,
+            "sample_count": 2
+          }
+        },
+        "per_incident": [
+          {
+            "incident_number": "SINC0000001",
+            "difficulty": "easy",
+            "predictions": [
+              "Service Disruption",
+              "Service Disruption",
+              "Service Disruption"
+            ],
+            "unique_predictions": [
+              "Service Disruption"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Service Disruption",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000002",
+            "difficulty": "medium",
+            "predictions": [
+              "Database",
+              "Database",
+              "Database"
+            ],
+            "unique_predictions": [
+              "Database"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Database",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000003",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000004",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000005",
+            "difficulty": "easy",
+            "predictions": [
+              "Security",
+              "Security",
+              "Security"
+            ],
+            "unique_predictions": [
+              "Security"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000006",
+            "difficulty": "easy",
+            "predictions": [
+              "__PARSE_ERROR__",
+              "__PARSE_ERROR__",
+              "__PARSE_ERROR__"
+            ],
+            "unique_predictions": [
+              "__PARSE_ERROR__"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": null,
+            "majority_fraction": 0
+          },
+          {
+            "incident_number": "SINC0000007",
+            "difficulty": "easy",
+            "predictions": [
+              "Service Disruption",
+              "Service Disruption",
+              "Service Disruption"
+            ],
+            "unique_predictions": [
+              "Service Disruption"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Service Disruption",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000008",
+            "difficulty": "easy",
+            "predictions": [
+              "Service Disruption",
+              "Service Disruption",
+              "Service Disruption"
+            ],
+            "unique_predictions": [
+              "Service Disruption"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Service Disruption",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000010",
+            "difficulty": "easy",
+            "predictions": [
+              "__PARSE_ERROR__",
+              "Inquiry/Help",
+              "Inquiry/Help"
+            ],
+            "unique_predictions": [
+              "__PARSE_ERROR__",
+              "Inquiry/Help"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 0.3333333333333333,
+            "majority_prediction": "Inquiry/Help",
+            "majority_fraction": 0.6666666666666666
+          },
+          {
+            "incident_number": "SINC0000011",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000012",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000013",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000014",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000015",
+            "difficulty": "easy",
+            "predictions": [
+              "Network",
+              "Network",
+              "Network"
+            ],
+            "unique_predictions": [
+              "Network"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000016",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware",
+              "Hardware",
+              "Hardware"
+            ],
+            "unique_predictions": [
+              "Hardware"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000017",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000018",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000019",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware",
+              "Hardware",
+              "Hardware"
+            ],
+            "unique_predictions": [
+              "Hardware"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000020",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000021",
+            "difficulty": "easy",
+            "predictions": [
+              "Network",
+              "Network",
+              "Network"
+            ],
+            "unique_predictions": [
+              "Network"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000022",
+            "difficulty": "easy",
+            "predictions": [
+              "Security",
+              "Security",
+              "Security"
+            ],
+            "unique_predictions": [
+              "Security"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000023",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware",
+              "Hardware",
+              "Hardware"
+            ],
+            "unique_predictions": [
+              "Hardware"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000024",
+            "difficulty": "easy",
+            "predictions": [
+              "Inquiry/Help",
+              "Inquiry/Help",
+              "Inquiry/Help"
+            ],
+            "unique_predictions": [
+              "Inquiry/Help"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Inquiry/Help",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000025",
+            "difficulty": "easy",
+            "predictions": [
+              "Request",
+              "Request",
+              "Request"
+            ],
+            "unique_predictions": [
+              "Request"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Request",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000026",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000027",
+            "difficulty": "easy",
+            "predictions": [
+              "__PARSE_ERROR__",
+              "__PARSE_ERROR__",
+              "__PARSE_ERROR__"
+            ],
+            "unique_predictions": [
+              "__PARSE_ERROR__"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": null,
+            "majority_fraction": 0
+          },
+          {
+            "incident_number": "SINC0000028",
+            "difficulty": "easy",
+            "predictions": [
+              "Security",
+              "Security",
+              "Security"
+            ],
+            "unique_predictions": [
+              "Security"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000029",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware",
+              "Hardware",
+              "Hardware"
+            ],
+            "unique_predictions": [
+              "Hardware"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000030",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "__PARSE_ERROR__",
+              "Software"
+            ],
+            "unique_predictions": [
+              "__PARSE_ERROR__",
+              "Software"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 0.3333333333333333,
+            "majority_prediction": "Software",
+            "majority_fraction": 0.6666666666666666
+          },
+          {
+            "incident_number": "SINC0000031",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware",
+              "Hardware",
+              "Hardware"
+            ],
+            "unique_predictions": [
+              "Hardware"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000032",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000033",
+            "difficulty": "easy",
+            "predictions": [
+              "Network",
+              "Network",
+              "Network"
+            ],
+            "unique_predictions": [
+              "Network"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000034",
+            "difficulty": "easy",
+            "predictions": [
+              "Security",
+              "Security",
+              "Security"
+            ],
+            "unique_predictions": [
+              "Security"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000035",
+            "difficulty": "easy",
+            "predictions": [
+              "Software",
+              "Software",
+              "Software"
+            ],
+            "unique_predictions": [
+              "Software"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Software",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000036",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware",
+              "Hardware",
+              "Hardware"
+            ],
+            "unique_predictions": [
+              "Hardware"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000037",
+            "difficulty": "medium",
+            "predictions": [
+              "Scheduled Maintenance",
+              "Scheduled Maintenance",
+              "Scheduled Maintenance"
+            ],
+            "unique_predictions": [
+              "Scheduled Maintenance"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Scheduled Maintenance",
+            "majority_fraction": 1.0
+          }
+        ]
+      },
+      "priority_assignment": {
+        "task": "priority_assignment",
+        "model": "gpt-4.1",
+        "num_runs": 3,
+        "sample_size": 36,
+        "consistency_rate": 1.0,
+        "avg_pairwise_agreement": 1.0,
+        "flip_rate": 0.0,
+        "by_difficulty": {
+          "easy": {
+            "consistency_rate": 1.0,
+            "avg_pairwise_agreement": 1.0,
+            "sample_count": 34
+          },
+          "medium": {
+            "consistency_rate": 1.0,
+            "avg_pairwise_agreement": 1.0,
+            "sample_count": 2
+          }
+        },
+        "per_incident": [
+          {
+            "incident_number": "SINC0000001",
+            "difficulty": "easy",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000002",
+            "difficulty": "medium",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000003",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000004",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000005",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000006",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000007",
+            "difficulty": "easy",
+            "predictions": [
+              "P1",
+              "P1",
+              "P1"
+            ],
+            "unique_predictions": [
+              "P1"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P1",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000008",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000010",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000011",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000012",
+            "difficulty": "easy",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000013",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000014",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000015",
+            "difficulty": "easy",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000016",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000017",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000018",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000019",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000020",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000021",
+            "difficulty": "easy",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000022",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000023",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000024",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000025",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000026",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000027",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000028",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000029",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000030",
+            "difficulty": "easy",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000031",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000032",
+            "difficulty": "easy",
+            "predictions": [
+              "P3",
+              "P3",
+              "P3"
+            ],
+            "unique_predictions": [
+              "P3"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P3",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000033",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000034",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000035",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000036",
+            "difficulty": "easy",
+            "predictions": [
+              "P4",
+              "P4",
+              "P4"
+            ],
+            "unique_predictions": [
+              "P4"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P4",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000037",
+            "difficulty": "medium",
+            "predictions": [
+              "P5",
+              "P5",
+              "P5"
+            ],
+            "unique_predictions": [
+              "P5"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "P5",
+            "majority_fraction": 1.0
+          }
+        ]
+      },
+      "assignment_group_routing": {
+        "task": "assignment_group_routing",
+        "model": "gpt-4.1",
+        "num_runs": 3,
+        "sample_size": 36,
+        "consistency_rate": 0.8333333333333334,
+        "avg_pairwise_agreement": 0.9259259259259258,
+        "flip_rate": 0.16666666666666663,
+        "by_difficulty": {
+          "easy": {
+            "consistency_rate": 0.8235294117647058,
+            "avg_pairwise_agreement": 0.9215686274509803,
+            "sample_count": 34
+          },
+          "medium": {
+            "consistency_rate": 1.0,
+            "avg_pairwise_agreement": 1.0,
+            "sample_count": 2
+          }
+        },
+        "per_incident": [
+          {
+            "incident_number": "SINC0000001",
+            "difficulty": "easy",
+            "predictions": [
+              "Application Support",
+              "Application Support",
+              "Application Support"
+            ],
+            "unique_predictions": [
+              "Application Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Application Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000002",
+            "difficulty": "medium",
+            "predictions": [
+              "Database Administration",
+              "Database Administration",
+              "Database Administration"
+            ],
+            "unique_predictions": [
+              "Database Administration"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Database Administration",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000003",
+            "difficulty": "easy",
+            "predictions": [
+              "Application Support",
+              "Application Support",
+              "Application Support"
+            ],
+            "unique_predictions": [
+              "Application Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Application Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000004",
+            "difficulty": "easy",
+            "predictions": [
+              "Server Operations",
+              "__PARSE_ERROR__",
+              "Server Operations"
+            ],
+            "unique_predictions": [
+              "__PARSE_ERROR__",
+              "Server Operations"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 0.3333333333333333,
+            "majority_prediction": "Server Operations",
+            "majority_fraction": 0.6666666666666666
+          },
+          {
+            "incident_number": "SINC0000005",
+            "difficulty": "easy",
+            "predictions": [
+              "Facilities",
+              "Facilities",
+              "Facilities"
+            ],
+            "unique_predictions": [
+              "Facilities"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Facilities",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000006",
+            "difficulty": "easy",
+            "predictions": [
+              "Desktop Support",
+              "__PARSE_ERROR__",
+              "Desktop Support"
+            ],
+            "unique_predictions": [
+              "__PARSE_ERROR__",
+              "Desktop Support"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 0.3333333333333333,
+            "majority_prediction": "Desktop Support",
+            "majority_fraction": 0.6666666666666666
+          },
+          {
+            "incident_number": "SINC0000007",
+            "difficulty": "easy",
+            "predictions": [
+              "Application Support",
+              "Application Support",
+              "Application Support"
+            ],
+            "unique_predictions": [
+              "Application Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Application Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000008",
+            "difficulty": "easy",
+            "predictions": [
+              "CRM Support",
+              "CRM Support",
+              "CRM Support"
+            ],
+            "unique_predictions": [
+              "CRM Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "CRM Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000010",
+            "difficulty": "easy",
+            "predictions": [
+              "__PARSE_ERROR__",
+              "__PARSE_ERROR__",
+              "__PARSE_ERROR__"
+            ],
+            "unique_predictions": [
+              "__PARSE_ERROR__"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": null,
+            "majority_fraction": 0
+          },
+          {
+            "incident_number": "SINC0000011",
+            "difficulty": "easy",
+            "predictions": [
+              "Server Operations",
+              "Server Operations",
+              "Server Operations"
+            ],
+            "unique_predictions": [
+              "Server Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Server Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000012",
+            "difficulty": "easy",
+            "predictions": [
+              "CRM Support",
+              "CRM Support",
+              "CRM Support"
+            ],
+            "unique_predictions": [
+              "CRM Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "CRM Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000013",
+            "difficulty": "easy",
+            "predictions": [
+              "Application Support",
+              "Application Support",
+              "Application Support"
+            ],
+            "unique_predictions": [
+              "Application Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Application Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000014",
+            "difficulty": "easy",
+            "predictions": [
+              "__PARSE_ERROR__",
+              "__PARSE_ERROR__",
+              "__PARSE_ERROR__"
+            ],
+            "unique_predictions": [
+              "__PARSE_ERROR__"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": null,
+            "majority_fraction": 0
+          },
+          {
+            "incident_number": "SINC0000015",
+            "difficulty": "easy",
+            "predictions": [
+              "Network Operations",
+              "Network Operations",
+              "Network Operations"
+            ],
+            "unique_predictions": [
+              "Network Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000016",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware Support",
+              "Hardware Support",
+              "Hardware Support"
+            ],
+            "unique_predictions": [
+              "Hardware Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000017",
+            "difficulty": "easy",
+            "predictions": [
+              "Email Support",
+              "Email Support",
+              "Email Support"
+            ],
+            "unique_predictions": [
+              "Email Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Email Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000018",
+            "difficulty": "easy",
+            "predictions": [
+              "Email Support",
+              "Email Support",
+              "Email Support"
+            ],
+            "unique_predictions": [
+              "Email Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Email Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000019",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware Support",
+              "Hardware Support",
+              "Hardware Support"
+            ],
+            "unique_predictions": [
+              "Hardware Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000020",
+            "difficulty": "easy",
+            "predictions": [
+              "Application Support",
+              "Application Support",
+              "Application Support"
+            ],
+            "unique_predictions": [
+              "Application Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Application Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000021",
+            "difficulty": "easy",
+            "predictions": [
+              "Network Operations",
+              "Network Operations",
+              "Network Operations"
+            ],
+            "unique_predictions": [
+              "Network Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000022",
+            "difficulty": "easy",
+            "predictions": [
+              "Security Operations",
+              "Security Operations",
+              "Security Operations"
+            ],
+            "unique_predictions": [
+              "Security Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000023",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware Support",
+              "Hardware Support",
+              "Hardware Support"
+            ],
+            "unique_predictions": [
+              "Hardware Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000024",
+            "difficulty": "easy",
+            "predictions": [
+              "__PARSE_ERROR__",
+              "__PARSE_ERROR__",
+              "Security Operations"
+            ],
+            "unique_predictions": [
+              "__PARSE_ERROR__",
+              "Security Operations"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 0.3333333333333333,
+            "majority_prediction": "Security Operations",
+            "majority_fraction": 0.3333333333333333
+          },
+          {
+            "incident_number": "SINC0000025",
+            "difficulty": "easy",
+            "predictions": [
+              "CRM Support",
+              "CRM Support",
+              "CRM Support"
+            ],
+            "unique_predictions": [
+              "CRM Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "CRM Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000026",
+            "difficulty": "easy",
+            "predictions": [
+              "Email Support",
+              "Email Support",
+              "Email Support"
+            ],
+            "unique_predictions": [
+              "Email Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Email Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000027",
+            "difficulty": "easy",
+            "predictions": [
+              "Email Support",
+              "Email Support",
+              "Email Support"
+            ],
+            "unique_predictions": [
+              "Email Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Email Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000028",
+            "difficulty": "easy",
+            "predictions": [
+              "Facilities",
+              "Facilities",
+              "Facilities"
+            ],
+            "unique_predictions": [
+              "Facilities"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Facilities",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000029",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware Support",
+              "Hardware Support",
+              "Hardware Support"
+            ],
+            "unique_predictions": [
+              "Hardware Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000030",
+            "difficulty": "easy",
+            "predictions": [
+              "CRM Support",
+              "CRM Support",
+              "CRM Support"
+            ],
+            "unique_predictions": [
+              "CRM Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "CRM Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000031",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware Support",
+              "Hardware Support",
+              "Hardware Support"
+            ],
+            "unique_predictions": [
+              "Hardware Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000032",
+            "difficulty": "easy",
+            "predictions": [
+              "CRM Support",
+              "CRM Support",
+              "CRM Support"
+            ],
+            "unique_predictions": [
+              "CRM Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "CRM Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000033",
+            "difficulty": "easy",
+            "predictions": [
+              "Network Operations",
+              "Network Operations",
+              "Network Operations"
+            ],
+            "unique_predictions": [
+              "Network Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Network Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000034",
+            "difficulty": "easy",
+            "predictions": [
+              "Security Operations",
+              "Security Operations",
+              "Security Operations"
+            ],
+            "unique_predictions": [
+              "Security Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Security Operations",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000035",
+            "difficulty": "easy",
+            "predictions": [
+              "__PARSE_ERROR__",
+              "__PARSE_ERROR__",
+              "Security Operations"
+            ],
+            "unique_predictions": [
+              "__PARSE_ERROR__",
+              "Security Operations"
+            ],
+            "is_consistent": false,
+            "pairwise_agreement": 0.3333333333333333,
+            "majority_prediction": "Security Operations",
+            "majority_fraction": 0.3333333333333333
+          },
+          {
+            "incident_number": "SINC0000036",
+            "difficulty": "easy",
+            "predictions": [
+              "Hardware Support",
+              "Hardware Support",
+              "Hardware Support"
+            ],
+            "unique_predictions": [
+              "Hardware Support"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Hardware Support",
+            "majority_fraction": 1.0
+          },
+          {
+            "incident_number": "SINC0000037",
+            "difficulty": "medium",
+            "predictions": [
+              "Server Operations",
+              "Server Operations",
+              "Server Operations"
+            ],
+            "unique_predictions": [
+              "Server Operations"
+            ],
+            "is_consistent": true,
+            "pairwise_agreement": 1.0,
+            "majority_prediction": "Server Operations",
+            "majority_fraction": 1.0
+          }
+        ]
+      }
+    }
+  },
+  "composite_scores": {
+    "gpt-5.2": 0.5141755853616417,
+    "gpt-4.1": 0.5239338151727257
+  },
+  "difficulty_breakdowns": {
+    "gpt-5.2": {
+      "categorization": {
+        "easy": {
+          "total_samples": 34,
+          "valid_predictions": 34,
+          "error_count": 0,
+          "parse_rate": 1.0,
+          "accuracy": 0.7352941176470589,
+          "macro_f1": 0.6551574475944223,
+          "weighted_f1": 0.7782444199399217,
+          "cohens_kappa": 0.6835573940020683,
+          "confusion_matrix": {
+            "labels": [
+              "Hardware",
+              "Inquiry/Help",
+              "Network",
+              "Request",
+              "Security",
+              "Service Disruption",
+              "Software"
+            ],
+            "matrix": [
+              [
+                6,
+                0,
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                1,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                4,
+                6
+              ]
+            ]
+          },
+          "per_class_report": {
+            "Hardware": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1-score": 0.8571428571428571,
+              "support": 8.0
+            },
+            "Inquiry/Help": {
+              "precision": 1.0,
+              "recall": 0.3333333333333333,
+              "f1-score": 0.5,
+              "support": 3.0
+            },
+            "Network": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 3.0
+            },
+            "Request": {
+              "precision": 0.8571428571428571,
+              "recall": 1.0,
+              "f1-score": 0.9230769230769231,
+              "support": 6.0
+            },
+            "Security": {
+              "precision": 0.42857142857142855,
+              "recall": 1.0,
+              "f1-score": 0.6,
+              "support": 3.0
+            },
+            "Service Disruption": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Software": {
+              "precision": 1.0,
+              "recall": 0.5454545454545454,
+              "f1-score": 0.7058823529411765,
+              "support": 11.0
+            },
+            "accuracy": 0.7352941176470589,
+            "macro avg": {
+              "precision": 0.7551020408163265,
+              "recall": 0.6612554112554113,
+              "f1-score": 0.6551574475944223,
+              "support": 34.0
+            },
+            "weighted avg": {
+              "precision": 0.9243697478991596,
+              "recall": 0.7352941176470589,
+              "f1-score": 0.7782444199399217,
+              "support": 34.0
+            }
+          }
+        },
+        "medium": {
+          "total_samples": 2,
+          "valid_predictions": 2,
+          "error_count": 0,
+          "parse_rate": 1.0,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "cohens_kappa": 1.0,
+          "confusion_matrix": {
+            "labels": [
+              "Database",
+              "Service Disruption"
+            ],
+            "matrix": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "per_class_report": {
+            "Database": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 1.0
+            },
+            "Service Disruption": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 1.0
+            },
+            "accuracy": 1.0,
+            "macro avg": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            },
+            "weighted avg": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            }
+          }
+        }
+      },
+      "priority_assignment": {
+        "easy": {
+          "total_samples": 34,
+          "valid_predictions": 34,
+          "error_count": 0,
+          "parse_rate": 1.0,
+          "accuracy": 0.47058823529411764,
+          "macro_f1": 0.4099071207430341,
+          "weighted_f1": 0.3689674012019668,
+          "cohens_kappa": 0.22727272727272707,
+          "off_by_one_accuracy": 1.0,
+          "confusion_matrix": {
+            "labels": [
+              "P1",
+              "P2",
+              "P3",
+              "P4",
+              "P5"
+            ],
+            "matrix": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                7,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                11,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                9,
+                0
+              ]
+            ]
+          },
+          "per_class_report": {
+            "P1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 1.0
+            },
+            "P2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 2.0
+            },
+            "P3": {
+              "precision": 0.6666666666666666,
+              "recall": 0.36363636363636365,
+              "f1-score": 0.47058823529411764,
+              "support": 11.0
+            },
+            "P4": {
+              "precision": 0.4074074074074074,
+              "recall": 1.0,
+              "f1-score": 0.5789473684210527,
+              "support": 11.0
+            },
+            "P5": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 9.0
+            },
+            "accuracy": 0.47058823529411764,
+            "macro avg": {
+              "precision": 0.4148148148148148,
+              "recall": 0.4727272727272728,
+              "f1-score": 0.4099071207430341,
+              "support": 34.0
+            },
+            "weighted avg": {
+              "precision": 0.3769063180827886,
+              "recall": 0.47058823529411764,
+              "f1-score": 0.3689674012019668,
+              "support": 34.0
+            }
+          },
+          "sla_breach_risk": {
+            "under_prioritized_rate": 0.2647058823529412,
+            "over_prioritized_rate": 0.2647058823529412,
+            "correct_rate": 0.47058823529411764
+          },
+          "critical_error_rate": 0.0,
+          "error_severity_distribution": {
+            "exact": 16,
+            "off_by_1": 18,
+            "off_by_2": 0,
+            "off_by_3_plus": 0
+          }
+        },
+        "medium": {
+          "total_samples": 2,
+          "valid_predictions": 2,
+          "error_count": 0,
+          "parse_rate": 1.0,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "cohens_kappa": 1.0,
+          "off_by_one_accuracy": 1.0,
+          "confusion_matrix": {
+            "labels": [
+              "P3",
+              "P4"
+            ],
+            "matrix": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "per_class_report": {
+            "P3": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 1.0
+            },
+            "P4": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 1.0
+            },
+            "accuracy": 1.0,
+            "macro avg": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            },
+            "weighted avg": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            }
+          },
+          "sla_breach_risk": {
+            "under_prioritized_rate": 0.0,
+            "over_prioritized_rate": 0.0,
+            "correct_rate": 1.0
+          },
+          "critical_error_rate": 0.0,
+          "error_severity_distribution": {
+            "exact": 2,
+            "off_by_1": 0,
+            "off_by_2": 0,
+            "off_by_3_plus": 0
+          }
+        }
+      },
+      "assignment_group_routing": {
+        "easy": {
+          "total_samples": 34,
+          "valid_predictions": 34,
+          "error_count": 0,
+          "parse_rate": 1.0,
+          "accuracy": 0.6176470588235294,
+          "macro_f1": 0.5753174603174603,
+          "weighted_f1": 0.5831699346405228,
+          "confusion_matrix": {
+            "labels": [
+              "Application Support",
+              "CRM Support",
+              "Desktop Support",
+              "Email Support",
+              "Facilities",
+              "Hardware Support",
+              "Network Operations",
+              "Security Operations",
+              "Server Operations",
+              "Service Desk"
+            ],
+            "matrix": [
+              [
+                4,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0,
+                4,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                1,
+                0,
+                0,
+                0,
+                4,
+                0,
+                1
+              ]
+            ]
+          },
+          "top_3_accuracy": 0.6176470588235294,
+          "per_class_report": {
+            "Application Support": {
+              "precision": 0.8,
+              "recall": 0.8,
+              "f1-score": 0.8,
+              "support": 5.0
+            },
+            "CRM Support": {
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1-score": 0.75,
+              "support": 3.0
+            },
+            "Desktop Support": {
+              "precision": 1.0,
+              "recall": 0.2,
+              "f1-score": 0.3333333333333333,
+              "support": 5.0
+            },
+            "Email Support": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1-score": 0.8571428571428571,
+              "support": 3.0
+            },
+            "Facilities": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            },
+            "Hardware Support": {
+              "precision": 0.2,
+              "recall": 1.0,
+              "f1-score": 0.3333333333333333,
+              "support": 1.0
+            },
+            "Network Operations": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1-score": 0.8571428571428571,
+              "support": 4.0
+            },
+            "Security Operations": {
+              "precision": 0.42857142857142855,
+              "recall": 1.0,
+              "f1-score": 0.6,
+              "support": 3.0
+            },
+            "Server Operations": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Service Desk": {
+              "precision": 1.0,
+              "recall": 0.125,
+              "f1-score": 0.2222222222222222,
+              "support": 8.0
+            },
+            "accuracy": 0.6176470588235294,
+            "macro avg": {
+              "precision": 0.6778571428571428,
+              "recall": 0.6875,
+              "f1-score": 0.5753174603174603,
+              "support": 34.0
+            },
+            "weighted avg": {
+              "precision": 0.8392857142857143,
+              "recall": 0.6176470588235294,
+              "f1-score": 0.5831699346405228,
+              "support": 34.0
+            }
+          },
+          "reassignment_rate": 0.38235294117647056
+        },
+        "medium": {
+          "total_samples": 2,
+          "valid_predictions": 2,
+          "error_count": 0,
+          "parse_rate": 1.0,
+          "accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "weighted_f1": 0.5,
+          "confusion_matrix": {
+            "labels": [
+              "Database Administration",
+              "Network Operations",
+              "Server Operations"
+            ],
+            "matrix": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "top_3_accuracy": 0.5,
+          "per_class_report": {
+            "Database Administration": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 1.0
+            },
+            "Network Operations": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Server Operations": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 1.0
+            },
+            "accuracy": 0.5,
+            "macro avg": {
+              "precision": 0.3333333333333333,
+              "recall": 0.3333333333333333,
+              "f1-score": 0.3333333333333333,
+              "support": 2.0
+            },
+            "weighted avg": {
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1-score": 0.5,
+              "support": 2.0
+            }
+          },
+          "reassignment_rate": 0.5
+        }
+      }
+    },
+    "gpt-4.1": {
+      "categorization": {
+        "easy": {
+          "total_samples": 34,
+          "valid_predictions": 31,
+          "error_count": 3,
+          "parse_rate": 0.9117647058823529,
+          "accuracy": 0.8064516129032258,
+          "macro_f1": 0.7346938775510204,
+          "weighted_f1": 0.8479262672811061,
+          "cohens_kappa": 0.7672090112640801,
+          "confusion_matrix": {
+            "labels": [
+              "Hardware",
+              "Inquiry/Help",
+              "Network",
+              "Request",
+              "Security",
+              "Service Disruption",
+              "Software"
+            ],
+            "matrix": [
+              [
+                6,
+                0,
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                6,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                3,
+                5
+              ]
+            ]
+          },
+          "per_class_report": {
+            "Hardware": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1-score": 0.8571428571428571,
+              "support": 8.0
+            },
+            "Inquiry/Help": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 3.0
+            },
+            "Network": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 3.0
+            },
+            "Request": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 6.0
+            },
+            "Security": {
+              "precision": 0.5,
+              "recall": 0.6666666666666666,
+              "f1-score": 0.5714285714285714,
+              "support": 3.0
+            },
+            "Service Disruption": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Software": {
+              "precision": 0.8333333333333334,
+              "recall": 0.625,
+              "f1-score": 0.7142857142857143,
+              "support": 8.0
+            },
+            "accuracy": 0.8064516129032258,
+            "macro avg": {
+              "precision": 0.7619047619047619,
+              "recall": 0.7202380952380952,
+              "f1-score": 0.7346938775510204,
+              "support": 31.0
+            },
+            "weighted avg": {
+              "precision": 0.9086021505376345,
+              "recall": 0.8064516129032258,
+              "f1-score": 0.8479262672811061,
+              "support": 31.0
+            }
+          }
+        },
+        "medium": {
+          "total_samples": 2,
+          "valid_predictions": 2,
+          "error_count": 0,
+          "parse_rate": 1.0,
+          "accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "weighted_f1": 0.5,
+          "cohens_kappa": 0.33333333333333337,
+          "confusion_matrix": {
+            "labels": [
+              "Database",
+              "Scheduled Maintenance",
+              "Service Disruption"
+            ],
+            "matrix": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ]
+          },
+          "per_class_report": {
+            "Database": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 1.0
+            },
+            "Scheduled Maintenance": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Service Disruption": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 1.0
+            },
+            "accuracy": 0.5,
+            "macro avg": {
+              "precision": 0.3333333333333333,
+              "recall": 0.3333333333333333,
+              "f1-score": 0.3333333333333333,
+              "support": 2.0
+            },
+            "weighted avg": {
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1-score": 0.5,
+              "support": 2.0
+            }
+          }
+        }
+      },
+      "priority_assignment": {
+        "easy": {
+          "total_samples": 34,
+          "valid_predictions": 34,
+          "error_count": 0,
+          "parse_rate": 1.0,
+          "accuracy": 0.47058823529411764,
+          "macro_f1": 0.4099071207430341,
+          "weighted_f1": 0.3689674012019668,
+          "cohens_kappa": 0.22727272727272707,
+          "off_by_one_accuracy": 1.0,
+          "confusion_matrix": {
+            "labels": [
+              "P1",
+              "P2",
+              "P3",
+              "P4",
+              "P5"
+            ],
+            "matrix": [
+              [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                4,
+                7,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                11,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                9,
+                0
+              ]
+            ]
+          },
+          "per_class_report": {
+            "P1": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 1.0
+            },
+            "P2": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 2.0
+            },
+            "P3": {
+              "precision": 0.6666666666666666,
+              "recall": 0.36363636363636365,
+              "f1-score": 0.47058823529411764,
+              "support": 11.0
+            },
+            "P4": {
+              "precision": 0.4074074074074074,
+              "recall": 1.0,
+              "f1-score": 0.5789473684210527,
+              "support": 11.0
+            },
+            "P5": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 9.0
+            },
+            "accuracy": 0.47058823529411764,
+            "macro avg": {
+              "precision": 0.4148148148148148,
+              "recall": 0.4727272727272728,
+              "f1-score": 0.4099071207430341,
+              "support": 34.0
+            },
+            "weighted avg": {
+              "precision": 0.3769063180827886,
+              "recall": 0.47058823529411764,
+              "f1-score": 0.3689674012019668,
+              "support": 34.0
+            }
+          },
+          "sla_breach_risk": {
+            "under_prioritized_rate": 0.2647058823529412,
+            "over_prioritized_rate": 0.2647058823529412,
+            "correct_rate": 0.47058823529411764
+          },
+          "critical_error_rate": 0.0,
+          "error_severity_distribution": {
+            "exact": 16,
+            "off_by_1": 18,
+            "off_by_2": 0,
+            "off_by_3_plus": 0
+          }
+        },
+        "medium": {
+          "total_samples": 2,
+          "valid_predictions": 2,
+          "error_count": 0,
+          "parse_rate": 1.0,
+          "accuracy": 0.5,
+          "macro_f1": 0.3333333333333333,
+          "weighted_f1": 0.5,
+          "cohens_kappa": 0.33333333333333337,
+          "off_by_one_accuracy": 1.0,
+          "confusion_matrix": {
+            "labels": [
+              "P3",
+              "P4",
+              "P5"
+            ],
+            "matrix": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0,
+                0,
+                0
+              ]
+            ]
+          },
+          "per_class_report": {
+            "P3": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 1.0
+            },
+            "P4": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 1.0
+            },
+            "P5": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "accuracy": 0.5,
+            "macro avg": {
+              "precision": 0.3333333333333333,
+              "recall": 0.3333333333333333,
+              "f1-score": 0.3333333333333333,
+              "support": 2.0
+            },
+            "weighted avg": {
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1-score": 0.5,
+              "support": 2.0
+            }
+          },
+          "sla_breach_risk": {
+            "under_prioritized_rate": 0.5,
+            "over_prioritized_rate": 0.0,
+            "correct_rate": 0.5
+          },
+          "critical_error_rate": 0.0,
+          "error_severity_distribution": {
+            "exact": 1,
+            "off_by_1": 1,
+            "off_by_2": 0,
+            "off_by_3_plus": 0
+          }
+        }
+      },
+      "assignment_group_routing": {
+        "easy": {
+          "total_samples": 34,
+          "valid_predictions": 31,
+          "error_count": 3,
+          "parse_rate": 0.9117647058823529,
+          "accuracy": 0.5806451612903226,
+          "macro_f1": 0.5277272727272727,
+          "weighted_f1": 0.508776707163804,
+          "confusion_matrix": {
+            "labels": [
+              "Application Support",
+              "CRM Support",
+              "Desktop Support",
+              "Email Support",
+              "Facilities",
+              "Hardware Support",
+              "Network Operations",
+              "Security Operations",
+              "Server Operations",
+              "Service Desk"
+            ],
+            "matrix": [
+              [
+                4,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                5,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                3,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                2,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                0,
+                1,
+                0,
+                0,
+                0,
+                1,
+                1,
+                0
+              ]
+            ]
+          },
+          "top_3_accuracy": 0.5806451612903226,
+          "per_class_report": {
+            "Application Support": {
+              "precision": 0.6666666666666666,
+              "recall": 0.8,
+              "f1-score": 0.7272727272727273,
+              "support": 5.0
+            },
+            "CRM Support": {
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1-score": 0.75,
+              "support": 3.0
+            },
+            "Desktop Support": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 5.0
+            },
+            "Email Support": {
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1-score": 0.8571428571428571,
+              "support": 3.0
+            },
+            "Facilities": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            },
+            "Hardware Support": {
+              "precision": 0.16666666666666666,
+              "recall": 1.0,
+              "f1-score": 0.2857142857142857,
+              "support": 1.0
+            },
+            "Network Operations": {
+              "precision": 1.0,
+              "recall": 0.75,
+              "f1-score": 0.8571428571428571,
+              "support": 4.0
+            },
+            "Security Operations": {
+              "precision": 0.6666666666666666,
+              "recall": 1.0,
+              "f1-score": 0.8,
+              "support": 2.0
+            },
+            "Server Operations": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 0.0
+            },
+            "Service Desk": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1-score": 0.0,
+              "support": 6.0
+            },
+            "accuracy": 0.5806451612903226,
+            "macro avg": {
+              "precision": 0.485,
+              "recall": 0.655,
+              "f1-score": 0.5277272727272727,
+              "support": 31.0
+            },
+            "weighted avg": {
+              "precision": 0.4801075268817204,
+              "recall": 0.5806451612903226,
+              "f1-score": 0.508776707163804,
+              "support": 31.0
+            }
+          },
+          "reassignment_rate": 0.41935483870967744
+        },
+        "medium": {
+          "total_samples": 2,
+          "valid_predictions": 2,
+          "error_count": 0,
+          "parse_rate": 1.0,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "confusion_matrix": {
+            "labels": [
+              "Database Administration",
+              "Server Operations"
+            ],
+            "matrix": [
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "top_3_accuracy": 1.0,
+          "per_class_report": {
+            "Database Administration": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 1.0
+            },
+            "Server Operations": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 1.0
+            },
+            "accuracy": 1.0,
+            "macro avg": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            },
+            "weighted avg": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1-score": 1.0,
+              "support": 2.0
+            }
+          },
+          "reassignment_rate": 0.0
+        }
+      }
+    }
+  }
+}

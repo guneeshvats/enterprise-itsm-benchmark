@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-04-26T20:43:38.125870",
+  "total_issues": 5,
+  "issues_by_severity": {
+    "high": 1,
+    "medium": 2,
+    "low": 2
+  },
+  "kb_stats": {
+    "no_kb_incidents": 301,
+    "no_kb_pct": 30.099999999999998,
+    "avg_keyword_overlap": 0.060390790529920954,
+    "total_real_articles": 761,
+    "total_decoy_articles": 1519,
+    "total_articles": 2280,
+    "referenced_kb_ids": 571,
+    "missing_articles": 1,
+    "incomplete_articles": 0
+  },
+  "relationship_stats": {
+    "group_sizes": {
+      "min": 2,
+      "max": 42,
+      "avg": 6.0
+    },
+    "coverage_pct": 10.2,
+    "incidents_with_related": 102,
+    "incidents_with_decoys": 347,
+    "type_distribution": {
+      "duplicate": 9,
+      "similar_but_different": 2365,
+      "same_root_cause": 62,
+      "applicable_resolution": 73
+    },
+    "total_relationships": 2509,
+    "total_problem_groups": 10,
+    "total_incidents_in_groups": 60
+  },
+  "issues": [
+    {
+      "check": "referential_integrity",
+      "severity": "high",
+      "message": "1 referenced KB IDs have no article",
+      "details": [
+        "KB0100152"
+      ]
+    },
+    {
+      "check": "no_match_coverage",
+      "severity": "low",
+      "message": "No-KB fraction is 30.1% (target: 10-15%)"
+    },
+    {
+      "check": "keyword_overlap",
+      "severity": "low",
+      "message": "Low keyword overlap (0.06) — decoys may be too easy"
+    },
+    {
+      "check": "problem_group_coherence",
+      "severity": "medium",
+      "message": "5 problem groups span multiple categories"
+    },
+    {
+      "check": "coverage",
+      "severity": "medium",
+      "message": "Only 10.2% of incidents have related incidents (target: 50-80%)"
+    }
+  ]
+}

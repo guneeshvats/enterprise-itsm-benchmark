@@ -1,0 +1,3926 @@
+{
+  "timestamp": "2026-04-26T20:42:50.075134",
+  "total_incidents": 1000,
+  "incidents_with_kb": 699,
+  "incidents_without_kb": 301,
+  "total_unique_kbs": 762,
+  "total_decoy_kbs": 974,
+  "difficulty": {
+    "easy": 254,
+    "medium": 19,
+    "hard": 120
+  },
+  "ground_truth": {
+    "INC3849201": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Hardware",
+      "subcategory": "Peripheral"
+    },
+    "INC0841936": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Security",
+      "subcategory": "Suspicious Activity"
+    },
+    "INC4837291": {
+      "correct_kb_ids": [
+        "KB0100001",
+        "KB0100446"
+      ],
+      "decoy_kb_ids": [
+        "KB0500341",
+        "KB0500342"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Software Request"
+    },
+    "INC0837461": {
+      "correct_kb_ids": [
+        "KB0100034",
+        "KB0100035"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0837421": {
+      "correct_kb_ids": [
+        "KB0100007",
+        "KB0100016"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Integration"
+    },
+    "INC4729183": {
+      "correct_kb_ids": [
+        "KB0100080",
+        "KB0100083"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Information"
+    },
+    "INC4827391": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "SSO"
+    },
+    "INC0834712": {
+      "correct_kb_ids": [
+        "KB0100027",
+        "KB0100611"
+      ],
+      "decoy_kb_ids": [
+        "KB0500671",
+        "KB0500672"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0836142": {
+      "correct_kb_ids": [
+        "KB0100002",
+        "KB0100009"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "MFA"
+    },
+    "INC0048392": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Network",
+      "subcategory": "WiFi"
+    },
+    "INC0483921": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Inquiry/Help",
+      "subcategory": "General"
+    },
+    "INC0842391": {
+      "correct_kb_ids": [
+        "KB0100216",
+        "KB0100424"
+      ],
+      "decoy_kb_ids": [
+        "KB0500297",
+        "KB0500298"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Service Request"
+    },
+    "INC0459382": {
+      "correct_kb_ids": [
+        "KB0100584",
+        "KB0100748"
+      ],
+      "decoy_kb_ids": [
+        "KB0500617",
+        "KB0500618",
+        "KB0500945",
+        "KB0500946"
+      ],
+      "has_matching_kb": true,
+      "category": "Database",
+      "subcategory": "Migration"
+    },
+    "INC4829137": {
+      "correct_kb_ids": [
+        "KB0100003",
+        "KB0100068"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC2847391": {
+      "correct_kb_ids": [
+        "KB0100106",
+        "KB0100247"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Change Request"
+    },
+    "INC3847261": {
+      "correct_kb_ids": [
+        "KB0100155",
+        "KB0100246"
+      ],
+      "decoy_kb_ids": [
+        "KB0500003",
+        "KB0500004"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Laptop"
+    },
+    "INC4832761": {
+      "correct_kb_ids": [
+        "KB0100258"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Change Request"
+    },
+    "INC0842751": {
+      "correct_kb_ids": [
+        "KB0100055",
+        "KB0100205"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0837462": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC4829136": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Email"
+    },
+    "INC0836421": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC2749361": {
+      "correct_kb_ids": [
+        "KB0100005",
+        "KB0100457"
+      ],
+      "decoy_kb_ids": [
+        "KB0500363",
+        "KB0500364"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "How-To"
+    },
+    "INC4729316": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Custom Application"
+    },
+    "INC0842731": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC4829316": {
+      "correct_kb_ids": [
+        "KB0100218",
+        "KB0100247"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "DLP Alert"
+    },
+    "INC4729156": {
+      "correct_kb_ids": [
+        "KB0100007",
+        "KB0100264"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "Connectivity"
+    },
+    "INC2458731": {
+      "correct_kb_ids": [
+        "KB0100100"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0483176": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Security",
+      "subcategory": "Suspicious Activity"
+    },
+    "INC0843621": {
+      "correct_kb_ids": [
+        "KB0100540"
+      ],
+      "decoy_kb_ids": [
+        "KB0500529",
+        "KB0500530"
+      ],
+      "has_matching_kb": true,
+      "category": "Database",
+      "subcategory": "Data Integrity"
+    },
+    "INC0841937": {
+      "correct_kb_ids": [
+        "KB0100171",
+        "KB0100172"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC0847392": {
+      "correct_kb_ids": [
+        "KB0100022",
+        "KB0100098"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC0746382": {
+      "correct_kb_ids": [
+        "KB0100299"
+      ],
+      "decoy_kb_ids": [
+        "KB0500047",
+        "KB0500048"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Information"
+    },
+    "INC4829317": {
+      "correct_kb_ids": [
+        "KB0100056",
+        "KB0100078"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "SSO"
+    },
+    "INC0842719": {
+      "correct_kb_ids": [
+        "KB0100200",
+        "KB0100301"
+      ],
+      "decoy_kb_ids": [
+        "KB0500051",
+        "KB0500052"
+      ],
+      "has_matching_kb": true,
+      "category": "Service Disruption",
+      "subcategory": "Capacity Issue"
+    },
+    "INC0458732": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Database",
+      "subcategory": "Data Integrity"
+    },
+    "INC1044832": {
+      "correct_kb_ids": [
+        "KB0100268"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "Connectivity"
+    },
+    "INC4839201": {
+      "correct_kb_ids": [
+        "KB0100019",
+        "KB0100068"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC0847312": {
+      "correct_kb_ids": [
+        "KB0100047",
+        "KB0100180"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Active Directory"
+    },
+    "INC4589031": {
+      "correct_kb_ids": [
+        "KB0100541"
+      ],
+      "decoy_kb_ids": [
+        "KB0500531",
+        "KB0500532"
+      ],
+      "has_matching_kb": true,
+      "category": "Database",
+      "subcategory": "Data Integrity"
+    },
+    "INC0846392": {
+      "correct_kb_ids": [
+        "KB0100209",
+        "KB0100261"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Suspicious Activity"
+    },
+    "INC4829157": {
+      "correct_kb_ids": [
+        "KB0100049",
+        "KB0100130"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Account Setup"
+    },
+    "INC4729136": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Hardware",
+      "subcategory": "Peripheral"
+    },
+    "INC2749183": {
+      "correct_kb_ids": [
+        "KB0100014",
+        "KB0100124"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "DLP Alert"
+    },
+    "INC0746152": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC3482197": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Password Reset"
+    },
+    "INC0835162": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC2746391": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0847361": {
+      "correct_kb_ids": [
+        "KB0100681"
+      ],
+      "decoy_kb_ids": [
+        "KB0500811",
+        "KB0500812"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "License Request"
+    },
+    "INC0839462": {
+      "correct_kb_ids": [
+        "KB0100031",
+        "KB0100057"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Access Violation"
+    },
+    "INC2746381": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0459721": {
+      "correct_kb_ids": [
+        "KB0100304",
+        "KB0100622"
+      ],
+      "decoy_kb_ids": [
+        "KB0500057",
+        "KB0500058",
+        "KB0500693",
+        "KB0500694"
+      ],
+      "has_matching_kb": true,
+      "category": "Mobile Device Management",
+      "subcategory": "MDM Enrollment"
+    },
+    "INC4829371": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0842761": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Service Disruption",
+      "subcategory": "Capacity Issue"
+    },
+    "INC0841732": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC2459173": {
+      "correct_kb_ids": [
+        "KB0100372",
+        "KB0100569"
+      ],
+      "decoy_kb_ids": [
+        "KB0500193",
+        "KB0500194",
+        "KB0500587",
+        "KB0500588"
+      ],
+      "has_matching_kb": true,
+      "category": "Printing",
+      "subcategory": "Network Printer"
+    },
+    "INC0742931": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0459821": {
+      "correct_kb_ids": [
+        "KB0100093",
+        "KB0100123"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0832741": {
+      "correct_kb_ids": [
+        "KB0100128",
+        "KB0100243"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC4829163": {
+      "correct_kb_ids": [
+        "KB0100194",
+        "KB0100227"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Mobile Device Management",
+      "subcategory": "Corporate Device"
+    },
+    "INC0049281": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "New Account"
+    },
+    "INC7429183": {
+      "correct_kb_ids": [
+        "KB0100102",
+        "KB0100185"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "SSO"
+    },
+    "INC0458392": {
+      "correct_kb_ids": [
+        "KB0100088",
+        "KB0100223"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC2748391": {
+      "correct_kb_ids": [
+        "KB0100102",
+        "KB0100151"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC8342751": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Security",
+      "subcategory": "Phishing"
+    },
+    "INC0458192": {
+      "correct_kb_ids": [
+        "KB0100494",
+        "KB0100495"
+      ],
+      "decoy_kb_ids": [
+        "KB0500437",
+        "KB0500438",
+        "KB0500439",
+        "KB0500440"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Phishing"
+    },
+    "INC0836147": {
+      "correct_kb_ids": [
+        "KB0100376",
+        "KB0100657"
+      ],
+      "decoy_kb_ids": [
+        "KB0500201",
+        "KB0500202",
+        "KB0500763",
+        "KB0500764"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Monitor"
+    },
+    "INC4821736": {
+      "correct_kb_ids": [
+        "KB0100011",
+        "KB0100759"
+      ],
+      "decoy_kb_ids": [
+        "KB0500967",
+        "KB0500968"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "Email Setup"
+    },
+    "INC0451732": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Hardware",
+      "subcategory": "Laptop"
+    },
+    "INC2481937": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Network",
+      "subcategory": "File Sharing"
+    },
+    "INC2947816": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "INC0458312": {
+      "correct_kb_ids": [
+        "KB0100393"
+      ],
+      "decoy_kb_ids": [
+        "KB0500235",
+        "KB0500236"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "SSO"
+    },
+    "INC0835174": {
+      "correct_kb_ids": [
+        "KB0100128",
+        "KB0100333"
+      ],
+      "decoy_kb_ids": [
+        "KB0500115",
+        "KB0500116"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0745832": {
+      "correct_kb_ids": [
+        "KB0100106",
+        "KB0100348"
+      ],
+      "decoy_kb_ids": [
+        "KB0500145",
+        "KB0500146"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0459812": {
+      "correct_kb_ids": [
+        "KB0100588",
+        "KB0100701"
+      ],
+      "decoy_kb_ids": [
+        "KB0500625",
+        "KB0500626",
+        "KB0500851",
+        "KB0500852"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Vulnerability"
+    },
+    "INC2749136": {
+      "correct_kb_ids": [
+        "KB0100068",
+        "KB0100182"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0459183": {
+      "correct_kb_ids": [
+        "KB0100270",
+        "KB0100363"
+      ],
+      "decoy_kb_ids": [
+        "KB0500175",
+        "KB0500176"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Server"
+    },
+    "INC0845173": {
+      "correct_kb_ids": [
+        "KB0100182",
+        "KB0100312"
+      ],
+      "decoy_kb_ids": [
+        "KB0500073",
+        "KB0500074"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Information"
+    },
+    "INC0458127": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Printing",
+      "subcategory": "Print Driver"
+    },
+    "INC0385174": {
+      "correct_kb_ids": [
+        "KB0100714"
+      ],
+      "decoy_kb_ids": [
+        "KB0500877",
+        "KB0500878"
+      ],
+      "has_matching_kb": true,
+      "category": "Printing",
+      "subcategory": "Multi-Function Device"
+    },
+    "INC3847291": {
+      "correct_kb_ids": [
+        "KB0100117",
+        "KB0100197"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Virtualization"
+    },
+    "INC2846391": {
+      "correct_kb_ids": [
+        "KB0100213",
+        "KB0100264"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Server"
+    },
+    "INC2749316": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Network",
+      "subcategory": "DNS"
+    },
+    "INC2483917": {
+      "correct_kb_ids": [
+        "KB0100400"
+      ],
+      "decoy_kb_ids": [
+        "KB0500249",
+        "KB0500250"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Account Lockout"
+    },
+    "INC4829173": {
+      "correct_kb_ids": [
+        "KB0100009",
+        "KB0100050"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Account Setup"
+    },
+    "INC0741936": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Security",
+      "subcategory": "Phishing"
+    },
+    "INC3842167": {
+      "correct_kb_ids": [
+        "KB0100743"
+      ],
+      "decoy_kb_ids": [
+        "KB0500935",
+        "KB0500936"
+      ],
+      "has_matching_kb": true,
+      "category": "Email",
+      "subcategory": "Email"
+    },
+    "INC0834721": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Conferencing"
+    },
+    "INC0843176": {
+      "correct_kb_ids": [
+        "KB0100137",
+        "KB0100598"
+      ],
+      "decoy_kb_ids": [
+        "KB0500645",
+        "KB0500646"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0483197": {
+      "correct_kb_ids": [
+        "KB0100321"
+      ],
+      "decoy_kb_ids": [
+        "KB0500091",
+        "KB0500092"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Peripheral"
+    },
+    "INC3842751": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "MFA"
+    },
+    "INC0836154": {
+      "correct_kb_ids": [
+        "KB0100012"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0836152": {
+      "correct_kb_ids": [
+        "KB0100013",
+        "KB0100101"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC4739201": {
+      "correct_kb_ids": [
+        "KB0100498"
+      ],
+      "decoy_kb_ids": [
+        "KB0500445",
+        "KB0500446"
+      ],
+      "has_matching_kb": true,
+      "category": "Service Disruption",
+      "subcategory": "Service Unavailable"
+    },
+    "INC1847362": {
+      "correct_kb_ids": [
+        "KB0100392"
+      ],
+      "decoy_kb_ids": [
+        "KB0500233",
+        "KB0500234"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "SSO"
+    },
+    "INC0847321": {
+      "correct_kb_ids": [
+        "KB0100276"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "Connectivity"
+    },
+    "INC3842716": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Security",
+      "subcategory": "DLP Alert"
+    },
+    "INC0837412": {
+      "correct_kb_ids": [
+        "KB0100032",
+        "KB0100098"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Telephony/VoIP",
+      "subcategory": "VoIP"
+    },
+    "INC0836177": {
+      "correct_kb_ids": [
+        "KB0100571"
+      ],
+      "decoy_kb_ids": [
+        "KB0500591",
+        "KB0500592"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Virtualization"
+    },
+    "INC0836472": {
+      "correct_kb_ids": [
+        "KB0100274",
+        "KB0100492"
+      ],
+      "decoy_kb_ids": [
+        "KB0500433",
+        "KB0500434"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "New Account"
+    },
+    "INC2459183": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Network",
+      "subcategory": "File Sharing"
+    },
+    "INC0427813": {
+      "correct_kb_ids": [
+        "KB0100322",
+        "KB0100443"
+      ],
+      "decoy_kb_ids": [
+        "KB0500093",
+        "KB0500094",
+        "KB0500335",
+        "KB0500336"
+      ],
+      "has_matching_kb": true,
+      "category": "Printing",
+      "subcategory": "Network Printer"
+    },
+    "INC0836194": {
+      "correct_kb_ids": [
+        "KB0100271",
+        "KB0100497"
+      ],
+      "decoy_kb_ids": [
+        "KB0500443",
+        "KB0500444"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Phishing"
+    },
+    "INC3841907": {
+      "correct_kb_ids": [
+        "KB0100272"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "Connectivity"
+    },
+    "INC4829176": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Service Request"
+    },
+    "INC0841963": {
+      "correct_kb_ids": [
+        "KB0100265"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "Connectivity"
+    },
+    "INC0842961": {
+      "correct_kb_ids": [
+        "KB0100275"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "Connectivity"
+    },
+    "INC0842917": {
+      "correct_kb_ids": [
+        "KB0100669",
+        "KB0100724"
+      ],
+      "decoy_kb_ids": [
+        "KB0500787",
+        "KB0500788",
+        "KB0500897",
+        "KB0500898"
+      ],
+      "has_matching_kb": true,
+      "category": "Telephony/VoIP",
+      "subcategory": "Call Routing"
+    },
+    "INC0843921": {
+      "correct_kb_ids": [
+        "KB0100254",
+        "KB0100255"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Active Directory"
+    },
+    "INC0839417": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Service Request"
+    },
+    "INC0843512": {
+      "correct_kb_ids": [
+        "KB0100447"
+      ],
+      "decoy_kb_ids": [
+        "KB0500343",
+        "KB0500344"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Software Request"
+    },
+    "INC0843167": {
+      "correct_kb_ids": [
+        "KB0100015",
+        "KB0100070"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0459831": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Integration"
+    },
+    "INC4827316": {
+      "correct_kb_ids": [
+        "KB0100451"
+      ],
+      "decoy_kb_ids": [
+        "KB0500351",
+        "KB0500352"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Software Request"
+    },
+    "INC0843721": {
+      "correct_kb_ids": [
+        "KB0100150",
+        "KB0100320"
+      ],
+      "decoy_kb_ids": [
+        "KB0500089",
+        "KB0500090"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Information"
+    },
+    "INC0548721": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Software Request"
+    },
+    "INC4382751": {
+      "correct_kb_ids": [
+        "KB0100577"
+      ],
+      "decoy_kb_ids": [
+        "KB0500603",
+        "KB0500604"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Productivity Suite"
+    },
+    "INC0458231": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Virtualization"
+    },
+    "INC4582731": {
+      "correct_kb_ids": [
+        "KB0100110"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC2741936": {
+      "correct_kb_ids": [
+        "KB0100065",
+        "KB0100556"
+      ],
+      "decoy_kb_ids": [
+        "KB0500561",
+        "KB0500562"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0746281": {
+      "correct_kb_ids": [
+        "KB0100017",
+        "KB0100018"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0842631": {
+      "correct_kb_ids": [
+        "KB0100404",
+        "KB0100434"
+      ],
+      "decoy_kb_ids": [
+        "KB0500257",
+        "KB0500258",
+        "KB0500317",
+        "KB0500318"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Custom Application"
+    },
+    "INC0836741": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Password Reset"
+    },
+    "INC0457283": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Inquiry/Help",
+      "subcategory": "General"
+    },
+    "INC1743921": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Change Request"
+    },
+    "INC0836419": {
+      "correct_kb_ids": [
+        "KB0100439",
+        "KB0100663"
+      ],
+      "decoy_kb_ids": [
+        "KB0500327",
+        "KB0500328",
+        "KB0500775",
+        "KB0500776"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Custom Application"
+    },
+    "INC2745931": {
+      "correct_kb_ids": [
+        "KB0100017"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0836241": {
+      "correct_kb_ids": [
+        "KB0100307",
+        "KB0100321"
+      ],
+      "decoy_kb_ids": [
+        "KB0500063",
+        "KB0500064",
+        "KB0500091",
+        "KB0500092"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Peripheral"
+    },
+    "INC0835721": {
+      "correct_kb_ids": [
+        "KB0100253"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Change Request"
+    },
+    "INC0457821": {
+      "correct_kb_ids": [
+        "KB0100488",
+        "KB0100733"
+      ],
+      "decoy_kb_ids": [
+        "KB0500425",
+        "KB0500426",
+        "KB0500915",
+        "KB0500916"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Data Breach"
+    },
+    "INC3847201": {
+      "correct_kb_ids": [
+        "KB0100434"
+      ],
+      "decoy_kb_ids": [
+        "KB0500317",
+        "KB0500318"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Custom Application"
+    },
+    "INC0745931": {
+      "correct_kb_ids": [
+        "KB0100098",
+        "KB0100099"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC3847621": {
+      "correct_kb_ids": [
+        "KB0100017",
+        "KB0100615"
+      ],
+      "decoy_kb_ids": [
+        "KB0500679",
+        "KB0500680"
+      ],
+      "has_matching_kb": true,
+      "category": "Service Disruption",
+      "subcategory": "Degradation"
+    },
+    "INC4829016": {
+      "correct_kb_ids": [
+        "KB0100516"
+      ],
+      "decoy_kb_ids": [
+        "KB0500481",
+        "KB0500482"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "Status Inquiry"
+    },
+    "INC4738291": {
+      "correct_kb_ids": [
+        "KB0100485",
+        "KB0100625"
+      ],
+      "decoy_kb_ids": [
+        "KB0500419",
+        "KB0500420",
+        "KB0500699",
+        "KB0500700"
+      ],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "DNS"
+    },
+    "INC0458273": {
+      "correct_kb_ids": [
+        "KB0100469",
+        "KB0100488"
+      ],
+      "decoy_kb_ids": [
+        "KB0500387",
+        "KB0500388",
+        "KB0500425",
+        "KB0500426"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "New Account"
+    },
+    "INC0846312": {
+      "correct_kb_ids": [
+        "KB0100020"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC2849176": {
+      "correct_kb_ids": [
+        "KB0100021"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC4821937": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0842916": {
+      "correct_kb_ids": [
+        "KB0100019"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0836492": {
+      "correct_kb_ids": [
+        "KB0100182",
+        "KB0100187"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "How-To"
+    },
+    "INC0842951": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Account Lockout"
+    },
+    "INC4583921": {
+      "correct_kb_ids": [
+        "KB0100591"
+      ],
+      "decoy_kb_ids": [
+        "KB0500631",
+        "KB0500632"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Compliance"
+    },
+    "INC4829631": {
+      "correct_kb_ids": [
+        "KB0100666",
+        "KB0100713"
+      ],
+      "decoy_kb_ids": [
+        "KB0500781",
+        "KB0500782",
+        "KB0500875",
+        "KB0500876"
+      ],
+      "has_matching_kb": true,
+      "category": "Database",
+      "subcategory": "Capacity"
+    },
+    "INC3489021": {
+      "correct_kb_ids": [
+        "KB0100133"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0831742": {
+      "correct_kb_ids": [
+        "KB0100101",
+        "KB0100189"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Email"
+    },
+    "INC0849303": {
+      "correct_kb_ids": [
+        "KB0100133"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC4829301": {
+      "correct_kb_ids": [
+        "KB0100023"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0831642": {
+      "correct_kb_ids": [
+        "KB0100127",
+        "KB0100214"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0831042": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Custom Application"
+    },
+    "INC0836412": {
+      "correct_kb_ids": [
+        "KB0100026",
+        "KB0100050"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0729451": {
+      "correct_kb_ids": [
+        "KB0100273",
+        "KB0100284"
+      ],
+      "decoy_kb_ids": [
+        "KB0500017",
+        "KB0500018"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "General"
+    },
+    "INC0843162": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Change Request"
+    },
+    "INC0749312": {
+      "correct_kb_ids": [
+        "KB0100617"
+      ],
+      "decoy_kb_ids": [
+        "KB0500683",
+        "KB0500684"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Docking Station"
+    },
+    "INC0483721": {
+      "correct_kb_ids": [
+        "KB0100324",
+        "KB0100613"
+      ],
+      "decoy_kb_ids": [
+        "KB0500097",
+        "KB0500098",
+        "KB0500675",
+        "KB0500676"
+      ],
+      "has_matching_kb": true,
+      "category": "Service Disruption",
+      "subcategory": "Degradation"
+    },
+    "INC0743291": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Update/Patch"
+    },
+    "INC0459321": {
+      "correct_kb_ids": [
+        "KB0100327"
+      ],
+      "decoy_kb_ids": [
+        "KB0500103",
+        "KB0500104"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Peripheral"
+    },
+    "INC0835261": {
+      "correct_kb_ids": [
+        "KB0100357"
+      ],
+      "decoy_kb_ids": [
+        "KB0500163",
+        "KB0500164"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Laptop"
+    },
+    "INC0458721": {
+      "correct_kb_ids": [
+        "KB0100264",
+        "KB0100538"
+      ],
+      "decoy_kb_ids": [
+        "KB0500525",
+        "KB0500526"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Conferencing"
+    },
+    "INC0458932": {
+      "correct_kb_ids": [
+        "KB0100176",
+        "KB0100187"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC0742831": {
+      "correct_kb_ids": [
+        "KB0100353"
+      ],
+      "decoy_kb_ids": [
+        "KB0500155",
+        "KB0500156"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Laptop"
+    },
+    "INC0743921": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Inquiry/Help",
+      "subcategory": "General"
+    },
+    "INC2386419": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Hardware Request"
+    },
+    "INC0839472": {
+      "correct_kb_ids": [
+        "KB0100052",
+        "KB0100151"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Cloud",
+      "subcategory": "Container/Kubernetes"
+    },
+    "INC0834172": {
+      "correct_kb_ids": [
+        "KB0100329"
+      ],
+      "decoy_kb_ids": [
+        "KB0500107",
+        "KB0500108"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Peripheral"
+    },
+    "INC0837451": {
+      "correct_kb_ids": [
+        "KB0100211",
+        "KB0100281"
+      ],
+      "decoy_kb_ids": [
+        "KB0500011",
+        "KB0500012"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Service Request"
+    },
+    "INC0834567": {
+      "correct_kb_ids": [
+        "KB0100458"
+      ],
+      "decoy_kb_ids": [
+        "KB0500365",
+        "KB0500366"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Desktop"
+    },
+    "INC0047832": {
+      "correct_kb_ids": [
+        "KB0100459"
+      ],
+      "decoy_kb_ids": [
+        "KB0500367",
+        "KB0500368"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Desktop"
+    },
+    "INC4529831": {
+      "correct_kb_ids": [
+        "KB0100350"
+      ],
+      "decoy_kb_ids": [
+        "KB0500149",
+        "KB0500150"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Laptop"
+    },
+    "INC0874362": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Virtualization"
+    },
+    "INC0458372": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Hardware",
+      "subcategory": "Docking Station"
+    },
+    "INC0845273": {
+      "correct_kb_ids": [
+        "KB0100358"
+      ],
+      "decoy_kb_ids": [
+        "KB0500165",
+        "KB0500166"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Laptop"
+    },
+    "INC0836157": {
+      "correct_kb_ids": [
+        "KB0100325"
+      ],
+      "decoy_kb_ids": [
+        "KB0500099",
+        "KB0500100"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Peripheral"
+    },
+    "INC0835942": {
+      "correct_kb_ids": [
+        "KB0100260",
+        "KB0100694"
+      ],
+      "decoy_kb_ids": [
+        "KB0500837",
+        "KB0500838"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Change Request"
+    },
+    "INC0836041": {
+      "correct_kb_ids": [
+        "KB0100661"
+      ],
+      "decoy_kb_ids": [
+        "KB0500771",
+        "KB0500772"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Update/Patch"
+    },
+    "INC0836512": {
+      "correct_kb_ids": [
+        "KB0100383"
+      ],
+      "decoy_kb_ids": [
+        "KB0500215",
+        "KB0500216"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Hardware Request"
+    },
+    "INC0847365": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Hardware",
+      "subcategory": "Laptop"
+    },
+    "INC0457832": {
+      "correct_kb_ids": [
+        "KB0100022",
+        "KB0100637"
+      ],
+      "decoy_kb_ids": [
+        "KB0500723",
+        "KB0500724"
+      ],
+      "has_matching_kb": true,
+      "category": "Printing",
+      "subcategory": "Local Printer"
+    },
+    "INC0487392": {
+      "correct_kb_ids": [
+        "KB0100019",
+        "KB0100428"
+      ],
+      "decoy_kb_ids": [
+        "KB0500305",
+        "KB0500306"
+      ],
+      "has_matching_kb": true,
+      "category": "Service Disruption",
+      "subcategory": "Outage"
+    },
+    "INC4837621": {
+      "correct_kb_ids": [
+        "KB0100028"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0459371": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0475382": {
+      "correct_kb_ids": [
+        "KB0100147"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0835194": {
+      "correct_kb_ids": [
+        "KB0100152"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC4830619": {
+      "correct_kb_ids": [
+        "KB0100030"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC2459381": {
+      "correct_kb_ids": [
+        "KB0100201"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Service Request"
+    },
+    "INC0839471": {
+      "correct_kb_ids": [
+        "KB0100230",
+        "KB0100317"
+      ],
+      "decoy_kb_ids": [
+        "KB0500083",
+        "KB0500084"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Information"
+    },
+    "INC0839142": {
+      "correct_kb_ids": [
+        "KB0100310"
+      ],
+      "decoy_kb_ids": [
+        "KB0500069",
+        "KB0500070"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Information"
+    },
+    "INC0741926": {
+      "correct_kb_ids": [
+        "KB0100223"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Integration"
+    },
+    "INC0835642": {
+      "correct_kb_ids": [
+        "KB0100064",
+        "KB0100749"
+      ],
+      "decoy_kb_ids": [
+        "KB0500947",
+        "KB0500948"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0740621": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "MFA"
+    },
+    "INC0841273": {
+      "correct_kb_ids": [
+        "KB0100363"
+      ],
+      "decoy_kb_ids": [
+        "KB0500175",
+        "KB0500176"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Password Reset"
+    },
+    "INC0836414": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Password Reset"
+    },
+    "INC0846157": {
+      "correct_kb_ids": [
+        "KB0100364"
+      ],
+      "decoy_kb_ids": [
+        "KB0500177",
+        "KB0500178"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Password Reset"
+    },
+    "INC2481736": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Productivity Suite"
+    },
+    "INC0841932": {
+      "correct_kb_ids": [
+        "KB0100578"
+      ],
+      "decoy_kb_ids": [
+        "KB0500605",
+        "KB0500606"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Productivity Suite"
+    },
+    "INC0842067": {
+      "correct_kb_ids": [
+        "KB0100580"
+      ],
+      "decoy_kb_ids": [
+        "KB0500609",
+        "KB0500610"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Productivity Suite"
+    },
+    "INC0742186": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Network",
+      "subcategory": "File Sharing"
+    },
+    "INC4827361": {
+      "correct_kb_ids": [
+        "KB0100033"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0823741": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Cloud",
+      "subcategory": "SaaS Application"
+    },
+    "INC0836425": {
+      "correct_kb_ids": [
+        "KB0100144"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0481732": {
+      "correct_kb_ids": [
+        "KB0100476"
+      ],
+      "decoy_kb_ids": [
+        "KB0500401",
+        "KB0500402"
+      ],
+      "has_matching_kb": true,
+      "category": "Cloud",
+      "subcategory": "SaaS Application"
+    },
+    "INC0843172": {
+      "correct_kb_ids": [
+        "KB0100581",
+        "KB0100736"
+      ],
+      "decoy_kb_ids": [
+        "KB0500611",
+        "KB0500612",
+        "KB0500921",
+        "KB0500922"
+      ],
+      "has_matching_kb": true,
+      "category": "Database",
+      "subcategory": "Performance"
+    },
+    "INC2849631": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Password Reset"
+    },
+    "INC2748931": {
+      "correct_kb_ids": [
+        "KB0100145"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0843761": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Network",
+      "subcategory": "File Sharing"
+    },
+    "INC0845632": {
+      "correct_kb_ids": [
+        "KB0100578",
+        "KB0100589"
+      ],
+      "decoy_kb_ids": [
+        "KB0500605",
+        "KB0500606",
+        "KB0500627",
+        "KB0500628"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Vulnerability"
+    },
+    "INC4829361": {
+      "correct_kb_ids": [
+        "KB0100058",
+        "KB0100535"
+      ],
+      "decoy_kb_ids": [
+        "KB0500519",
+        "KB0500520"
+      ],
+      "has_matching_kb": true,
+      "category": "Cloud",
+      "subcategory": "Azure"
+    },
+    "INC0835472": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Service Disruption",
+      "subcategory": "Outage"
+    },
+    "INC0729441": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Printing",
+      "subcategory": "Print Driver"
+    },
+    "INC0842641": {
+      "correct_kb_ids": [
+        "KB0100670"
+      ],
+      "decoy_kb_ids": [
+        "KB0500789",
+        "KB0500790"
+      ],
+      "has_matching_kb": true,
+      "category": "Printing",
+      "subcategory": "Print Server"
+    },
+    "INC0844123": {
+      "correct_kb_ids": [
+        "KB0100105",
+        "KB0100563"
+      ],
+      "decoy_kb_ids": [
+        "KB0500575",
+        "KB0500576"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0836452": {
+      "correct_kb_ids": [
+        "KB0100564"
+      ],
+      "decoy_kb_ids": [
+        "KB0500577",
+        "KB0500578"
+      ],
+      "has_matching_kb": true,
+      "category": "Printing",
+      "subcategory": "Network Printer"
+    },
+    "INC7421936": {
+      "correct_kb_ids": [
+        "KB0100671"
+      ],
+      "decoy_kb_ids": [
+        "KB0500791",
+        "KB0500792"
+      ],
+      "has_matching_kb": true,
+      "category": "Printing",
+      "subcategory": "Print Server"
+    },
+    "INC0451873": {
+      "correct_kb_ids": [
+        "KB0100670"
+      ],
+      "decoy_kb_ids": [
+        "KB0500789",
+        "KB0500790"
+      ],
+      "has_matching_kb": true,
+      "category": "Printing",
+      "subcategory": "Print Server"
+    },
+    "INC0453987": {
+      "correct_kb_ids": [
+        "KB0100036"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC3845721": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Printing",
+      "subcategory": "Print Driver"
+    },
+    "INC4389157": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Printing",
+      "subcategory": "Print Server"
+    },
+    "INC0483951": {
+      "correct_kb_ids": [
+        "KB0100715"
+      ],
+      "decoy_kb_ids": [
+        "KB0500879",
+        "KB0500880"
+      ],
+      "has_matching_kb": true,
+      "category": "Printing",
+      "subcategory": "Multi-Function Device"
+    },
+    "INC4738201": {
+      "correct_kb_ids": [
+        "KB0100563"
+      ],
+      "decoy_kb_ids": [
+        "KB0500575",
+        "KB0500576"
+      ],
+      "has_matching_kb": true,
+      "category": "Printing",
+      "subcategory": "Network Printer"
+    },
+    "INC0472381": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Cloud",
+      "subcategory": "Azure"
+    },
+    "INC0846932": {
+      "correct_kb_ids": [
+        "KB0100752"
+      ],
+      "decoy_kb_ids": [
+        "KB0500953",
+        "KB0500954"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "UPS/Power"
+    },
+    "INC4829061": {
+      "correct_kb_ids": [
+        "KB0100037"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC7429513": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Mobile Device Management",
+      "subcategory": "Device Policy"
+    },
+    "INC0457623": {
+      "correct_kb_ids": [
+        "KB0100688"
+      ],
+      "decoy_kb_ids": [
+        "KB0500825",
+        "KB0500826"
+      ],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "Performance"
+    },
+    "INC0749281": {
+      "correct_kb_ids": [
+        "KB0100087",
+        "KB0100331"
+      ],
+      "decoy_kb_ids": [
+        "KB0500111",
+        "KB0500112"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Account Lockout"
+    },
+    "INC2749381": {
+      "correct_kb_ids": [
+        "KB0100038",
+        "KB0100165"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC4829517": {
+      "correct_kb_ids": [
+        "KB0100141",
+        "KB0100608"
+      ],
+      "decoy_kb_ids": [
+        "KB0500665",
+        "KB0500666"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0487391": {
+      "correct_kb_ids": [
+        "KB0100587"
+      ],
+      "decoy_kb_ids": [
+        "KB0500623",
+        "KB0500624"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Vulnerability"
+    },
+    "INC0843952": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Hardware",
+      "subcategory": "Tablet"
+    },
+    "INC0836499": {
+      "correct_kb_ids": [
+        "KB0100039"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC4829613": {
+      "correct_kb_ids": [
+        "KB0100043",
+        "KB0100527"
+      ],
+      "decoy_kb_ids": [
+        "KB0500503",
+        "KB0500504"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Storage"
+    },
+    "INC0842157": {
+      "correct_kb_ids": [
+        "KB0100044"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0641732": {
+      "correct_kb_ids": [
+        "KB0100609"
+      ],
+      "decoy_kb_ids": [
+        "KB0500667",
+        "KB0500668"
+      ],
+      "has_matching_kb": true,
+      "category": "Service Disruption",
+      "subcategory": "Partial Outage"
+    },
+    "INC4829156": {
+      "correct_kb_ids": [
+        "KB0100045"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC1837462": {
+      "correct_kb_ids": [
+        "KB0100283"
+      ],
+      "decoy_kb_ids": [
+        "KB0500015",
+        "KB0500016"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "General"
+    },
+    "INC0836510": {
+      "correct_kb_ids": [
+        "KB0100285"
+      ],
+      "decoy_kb_ids": [
+        "KB0500019",
+        "KB0500020"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "General"
+    },
+    "INC5829314": {
+      "correct_kb_ids": [
+        "KB0100289"
+      ],
+      "decoy_kb_ids": [
+        "KB0500027",
+        "KB0500028"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "General"
+    },
+    "INC2749513": {
+      "correct_kb_ids": [
+        "KB0100192"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Email"
+    },
+    "INC4829516": {
+      "correct_kb_ids": [
+        "KB0100291"
+      ],
+      "decoy_kb_ids": [
+        "KB0500031",
+        "KB0500032"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "General"
+    },
+    "INC2749518": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Inquiry/Help",
+      "subcategory": "General"
+    },
+    "INC2749615": {
+      "correct_kb_ids": [
+        "KB0100290"
+      ],
+      "decoy_kb_ids": [
+        "KB0500029",
+        "KB0500030"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "General"
+    },
+    "INC0835274": {
+      "correct_kb_ids": [
+        "KB0100047"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0837452": {
+      "correct_kb_ids": [
+        "KB0100662"
+      ],
+      "decoy_kb_ids": [
+        "KB0500773",
+        "KB0500774"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Update/Patch"
+    },
+    "INC0048721": {
+      "correct_kb_ids": [
+        "KB0100048",
+        "KB0100333"
+      ],
+      "decoy_kb_ids": [
+        "KB0500115",
+        "KB0500116"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Suspicious Activity"
+    },
+    "INC0540830": {
+      "correct_kb_ids": [
+        "KB0100500"
+      ],
+      "decoy_kb_ids": [
+        "KB0500449",
+        "KB0500450"
+      ],
+      "has_matching_kb": true,
+      "category": "Service Disruption",
+      "subcategory": "Service Unavailable"
+    },
+    "INC3849152": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "CRM"
+    },
+    "INC1749382": {
+      "correct_kb_ids": [
+        "KB0100231"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Integration"
+    },
+    "INC0846534": {
+      "correct_kb_ids": [
+        "KB0100293"
+      ],
+      "decoy_kb_ids": [
+        "KB0500035",
+        "KB0500036"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "General"
+    },
+    "INC0745932": {
+      "correct_kb_ids": [
+        "KB0100406"
+      ],
+      "decoy_kb_ids": [
+        "KB0500261",
+        "KB0500262"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Account Lockout"
+    },
+    "INC4581732": {
+      "correct_kb_ids": [
+        "KB0100232"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Integration"
+    },
+    "INC0459832": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Service Disruption",
+      "subcategory": "Service Unavailable"
+    },
+    "INC0482751": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC3845172": {
+      "correct_kb_ids": [
+        "KB0100480"
+      ],
+      "decoy_kb_ids": [
+        "KB0500409",
+        "KB0500410"
+      ],
+      "has_matching_kb": true,
+      "category": "Cloud",
+      "subcategory": "SaaS Application"
+    },
+    "INC3456789": {
+      "correct_kb_ids": [
+        "KB0100596"
+      ],
+      "decoy_kb_ids": [
+        "KB0500641",
+        "KB0500642"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Policy Violation"
+    },
+    "INC0531842": {
+      "correct_kb_ids": [
+        "KB0100575"
+      ],
+      "decoy_kb_ids": [
+        "KB0500599",
+        "KB0500600"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Virtualization"
+    },
+    "INC3847192": {
+      "correct_kb_ids": [
+        "KB0100467"
+      ],
+      "decoy_kb_ids": [
+        "KB0500383",
+        "KB0500384"
+      ],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "VPN"
+    },
+    "INC0456721": {
+      "correct_kb_ids": [
+        "KB0100277",
+        "KB0100597"
+      ],
+      "decoy_kb_ids": [
+        "KB0500643",
+        "KB0500644"
+      ],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "Connectivity"
+    },
+    "INC4829565": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0834762": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Database",
+      "subcategory": "Data Integrity"
+    },
+    "INC4382716": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Custom Application"
+    },
+    "INC0835741": {
+      "correct_kb_ids": [
+        "KB0100435"
+      ],
+      "decoy_kb_ids": [
+        "KB0500319",
+        "KB0500320"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Custom Application"
+    },
+    "INC0845177": {
+      "correct_kb_ids": [
+        "KB0100503"
+      ],
+      "decoy_kb_ids": [
+        "KB0500455",
+        "KB0500456"
+      ],
+      "has_matching_kb": true,
+      "category": "Service Disruption",
+      "subcategory": "Service Unavailable"
+    },
+    "INC0741580": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Cloud",
+      "subcategory": "Container/Kubernetes"
+    },
+    "INC0483592": {
+      "correct_kb_ids": [
+        "KB0100479"
+      ],
+      "decoy_kb_ids": [
+        "KB0500407",
+        "KB0500408"
+      ],
+      "has_matching_kb": true,
+      "category": "Cloud",
+      "subcategory": "SaaS Application"
+    },
+    "INC0845362": {
+      "correct_kb_ids": [
+        "KB0100702"
+      ],
+      "decoy_kb_ids": [
+        "KB0500853",
+        "KB0500854"
+      ],
+      "has_matching_kb": true,
+      "category": "Backup/Recovery",
+      "subcategory": "Data Recovery"
+    },
+    "INC0749821": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Integration"
+    },
+    "INC0839451": {
+      "correct_kb_ids": [
+        "KB0100263"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "Connectivity"
+    },
+    "INC0481591": {
+      "correct_kb_ids": [
+        "KB0100440"
+      ],
+      "decoy_kb_ids": [
+        "KB0500329",
+        "KB0500330"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Custom Application"
+    },
+    "INC4831592": {
+      "correct_kb_ids": [
+        "KB0100225"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Integration"
+    },
+    "INC0842619": {
+      "correct_kb_ids": [
+        "KB0100640"
+      ],
+      "decoy_kb_ids": [
+        "KB0500729",
+        "KB0500730"
+      ],
+      "has_matching_kb": true,
+      "category": "Cloud",
+      "subcategory": "AWS"
+    },
+    "INC0741592": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Integration"
+    },
+    "INC2749651": {
+      "correct_kb_ids": [
+        "KB0100685"
+      ],
+      "decoy_kb_ids": [
+        "KB0500819",
+        "KB0500820"
+      ],
+      "has_matching_kb": true,
+      "category": "Service Disruption",
+      "subcategory": "Performance Degradation"
+    },
+    "INC0548932": {
+      "correct_kb_ids": [
+        "KB0100641"
+      ],
+      "decoy_kb_ids": [
+        "KB0500731",
+        "KB0500732"
+      ],
+      "has_matching_kb": true,
+      "category": "Cloud",
+      "subcategory": "AWS"
+    },
+    "INC0834612": {
+      "correct_kb_ids": [
+        "KB0100225",
+        "KB0100505"
+      ],
+      "decoy_kb_ids": [
+        "KB0500459",
+        "KB0500460"
+      ],
+      "has_matching_kb": true,
+      "category": "Service Disruption",
+      "subcategory": "Service Unavailable"
+    },
+    "INC2749605": {
+      "correct_kb_ids": [
+        "KB0100441"
+      ],
+      "decoy_kb_ids": [
+        "KB0500331",
+        "KB0500332"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Custom Application"
+    },
+    "INC0048732": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Integration"
+    },
+    "INC0458612": {
+      "correct_kb_ids": [
+        "KB0100642"
+      ],
+      "decoy_kb_ids": [
+        "KB0500733",
+        "KB0500734"
+      ],
+      "has_matching_kb": true,
+      "category": "Cloud",
+      "subcategory": "AWS"
+    },
+    "INC0842611": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Cloud",
+      "subcategory": "AWS"
+    },
+    "INC0846152": {
+      "correct_kb_ids": [
+        "KB0100705"
+      ],
+      "decoy_kb_ids": [
+        "KB0500859",
+        "KB0500860"
+      ],
+      "has_matching_kb": true,
+      "category": "Cloud",
+      "subcategory": "Container/Kubernetes"
+    },
+    "INC0742961": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Service Request"
+    },
+    "INC3849621": {
+      "correct_kb_ids": [
+        "KB0100060"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC4829713": {
+      "correct_kb_ids": [
+        "KB0100141"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0847261": {
+      "correct_kb_ids": [
+        "KB0100561"
+      ],
+      "decoy_kb_ids": [
+        "KB0500571",
+        "KB0500572"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "CRM"
+    },
+    "INC3829461": {
+      "correct_kb_ids": [
+        "KB0100156"
+      ],
+      "decoy_kb_ids": [
+        "KB0500005",
+        "KB0500006"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC1730462": {
+      "correct_kb_ids": [
+        "KB0100435"
+      ],
+      "decoy_kb_ids": [
+        "KB0500319",
+        "KB0500320"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Custom Application"
+    },
+    "INC0846317": {
+      "correct_kb_ids": [
+        "KB0100246",
+        "KB0100628"
+      ],
+      "decoy_kb_ids": [
+        "KB0500705",
+        "KB0500706"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Browser"
+    },
+    "INC0842632": {
+      "correct_kb_ids": [
+        "KB0100063"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0736482": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Custom Application"
+    },
+    "INC0839642": {
+      "correct_kb_ids": [
+        "KB0100157",
+        "KB0100390"
+      ],
+      "decoy_kb_ids": [
+        "KB0500007",
+        "KB0500008",
+        "KB0500229",
+        "KB0500230"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Hardware Request"
+    },
+    "INC0839461": {
+      "correct_kb_ids": [
+        "KB0100158"
+      ],
+      "decoy_kb_ids": [
+        "KB0500009",
+        "KB0500010"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC4729816": {
+      "correct_kb_ids": [
+        "KB0100065"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0459683": {
+      "correct_kb_ids": [
+        "KB0100066"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC4829716": {
+      "correct_kb_ids": [
+        "KB0100069"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0741965": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Network",
+      "subcategory": "Connectivity"
+    },
+    "INC0456789": {
+      "correct_kb_ids": [
+        "KB0100067"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0843912": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0459862": {
+      "correct_kb_ids": [
+        "KB0100130"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0839164": {
+      "correct_kb_ids": [
+        "KB0100143"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0842763": {
+      "correct_kb_ids": [
+        "KB0100098",
+        "KB0100099"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0458665": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC3746281": {
+      "correct_kb_ids": [
+        "KB0100235"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Integration"
+    },
+    "INC0845162": {
+      "correct_kb_ids": [
+        "KB0100149"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0426719": {
+      "correct_kb_ids": [
+        "KB0100758"
+      ],
+      "decoy_kb_ids": [
+        "KB0500965",
+        "KB0500966"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Licensing"
+    },
+    "INC0742631": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0834761": {
+      "correct_kb_ids": [
+        "KB0100077"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0048621": {
+      "correct_kb_ids": [
+        "KB0100193"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Email"
+    },
+    "INC0837642": {
+      "correct_kb_ids": [
+        "KB0100072",
+        "KB0100219"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Service Request"
+    },
+    "INC0742685": {
+      "correct_kb_ids": [
+        "KB0100689"
+      ],
+      "decoy_kb_ids": [
+        "KB0500827",
+        "KB0500828"
+      ],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "Performance"
+    },
+    "INC0842692": {
+      "correct_kb_ids": [
+        "KB0100180"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Email"
+    },
+    "INC0384761": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Email"
+    },
+    "INC0842713": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Virtualization"
+    },
+    "INC3841957": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Email"
+    },
+    "INC0839412": {
+      "correct_kb_ids": [
+        "KB0100534"
+      ],
+      "decoy_kb_ids": [
+        "KB0500517",
+        "KB0500518"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Conferencing"
+    },
+    "INC0458712": {
+      "correct_kb_ids": [
+        "KB0100384"
+      ],
+      "decoy_kb_ids": [
+        "KB0500217",
+        "KB0500218"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Hardware Request"
+    },
+    "INC0741582": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Browser"
+    },
+    "INC0835717": {
+      "correct_kb_ids": [
+        "KB0100120"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0842718": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Service Request"
+    },
+    "INC0835725": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Service Disruption",
+      "subcategory": "Service Unavailable"
+    },
+    "INC0842716": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "MFA"
+    },
+    "INC0741632": {
+      "correct_kb_ids": [
+        "KB0100616"
+      ],
+      "decoy_kb_ids": [
+        "KB0500681",
+        "KB0500682"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Docking Station"
+    },
+    "INC5429183": {
+      "correct_kb_ids": [
+        "KB0100113"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0836742": {
+      "correct_kb_ids": [
+        "KB0100343"
+      ],
+      "decoy_kb_ids": [
+        "KB0500135",
+        "KB0500136"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Suspicious Activity"
+    },
+    "INC2749631": {
+      "correct_kb_ids": [
+        "KB0100673"
+      ],
+      "decoy_kb_ids": [
+        "KB0500795",
+        "KB0500796"
+      ],
+      "has_matching_kb": true,
+      "category": "Telephony/VoIP",
+      "subcategory": "Teams/Zoom Calling"
+    },
+    "INC0744123": {
+      "correct_kb_ids": [
+        "KB0100668"
+      ],
+      "decoy_kb_ids": [
+        "KB0500785",
+        "KB0500786"
+      ],
+      "has_matching_kb": true,
+      "category": "Telephony/VoIP",
+      "subcategory": "Call Routing"
+    },
+    "INC0842750": {
+      "correct_kb_ids": [
+        "KB0100675"
+      ],
+      "decoy_kb_ids": [
+        "KB0500799",
+        "KB0500800"
+      ],
+      "has_matching_kb": true,
+      "category": "Telephony/VoIP",
+      "subcategory": "Teams/Zoom Calling"
+    },
+    "INC4839206": {
+      "correct_kb_ids": [
+        "KB0100531"
+      ],
+      "decoy_kb_ids": [
+        "KB0500511",
+        "KB0500512"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Conferencing"
+    },
+    "INC0842759": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Conferencing"
+    },
+    "INC0826157": {
+      "correct_kb_ids": [
+        "KB0100676"
+      ],
+      "decoy_kb_ids": [
+        "KB0500801",
+        "KB0500802"
+      ],
+      "has_matching_kb": true,
+      "category": "Telephony/VoIP",
+      "subcategory": "Teams/Zoom Calling"
+    },
+    "INC0458763": {
+      "correct_kb_ids": [
+        "KB0100633"
+      ],
+      "decoy_kb_ids": [
+        "KB0500715",
+        "KB0500716"
+      ],
+      "has_matching_kb": true,
+      "category": "Telephony/VoIP",
+      "subcategory": "VoIP"
+    },
+    "INC0834769": {
+      "correct_kb_ids": [
+        "KB0100521"
+      ],
+      "decoy_kb_ids": [
+        "KB0500491",
+        "KB0500492"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "Status Inquiry"
+    },
+    "INC0741963": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Change Request"
+    },
+    "INC0547712": {
+      "correct_kb_ids": [
+        "KB0100159"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC7429613": {
+      "correct_kb_ids": [
+        "KB0100081"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC3849172": {
+      "correct_kb_ids": [
+        "KB0100162"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC2485931": {
+      "correct_kb_ids": [
+        "KB0100391"
+      ],
+      "decoy_kb_ids": [
+        "KB0500231",
+        "KB0500232"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Hardware Request"
+    },
+    "INC0836471": {
+      "correct_kb_ids": [
+        "KB0100163"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC4938271": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Database",
+      "subcategory": "Data Integrity"
+    },
+    "INC2784591": {
+      "correct_kb_ids": [
+        "KB0100089"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0830041": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC4821903": {
+      "correct_kb_ids": [
+        "KB0100083"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC3847206": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0835172": {
+      "correct_kb_ids": [
+        "KB0100245"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Change Request"
+    },
+    "INC5831942": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Security",
+      "subcategory": "Malware"
+    },
+    "INC0841763": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Security",
+      "subcategory": "Malware"
+    },
+    "INC0457812": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Security",
+      "subcategory": "Suspicious Activity"
+    },
+    "INC0835142": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Security",
+      "subcategory": "Compliance"
+    },
+    "INC0729483": {
+      "correct_kb_ids": [
+        "KB0100413"
+      ],
+      "decoy_kb_ids": [
+        "KB0500275",
+        "KB0500276"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Active Directory"
+    },
+    "INC0831746": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Security",
+      "subcategory": "Access Violation"
+    },
+    "INC0841729": {
+      "correct_kb_ids": [
+        "KB0100115"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0832147": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC0842176": {
+      "correct_kb_ids": [
+        "KB0100128",
+        "KB0100249"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Change Request"
+    },
+    "INC4826913": {
+      "correct_kb_ids": [
+        "KB0100388"
+      ],
+      "decoy_kb_ids": [
+        "KB0500225",
+        "KB0500226"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Hardware Request"
+    },
+    "INC4830196": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0830942": {
+      "correct_kb_ids": [
+        "KB0100493"
+      ],
+      "decoy_kb_ids": [
+        "KB0500435",
+        "KB0500436"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Phishing"
+    },
+    "INC2849137": {
+      "correct_kb_ids": [
+        "KB0100129",
+        "KB0100493"
+      ],
+      "decoy_kb_ids": [
+        "KB0500435",
+        "KB0500436"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Phishing"
+    },
+    "INC5832041": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "License Request"
+    },
+    "INC0741836": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC0831964": {
+      "correct_kb_ids": [
+        "KB0100138"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0734186": {
+      "correct_kb_ids": [
+        "KB0100215"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Service Request"
+    },
+    "INC0486317": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Mobile Device Management",
+      "subcategory": "Remote Wipe"
+    },
+    "INC0836249": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Network",
+      "subcategory": "File Sharing"
+    },
+    "INC0845271": {
+      "correct_kb_ids": [
+        "KB0100761"
+      ],
+      "decoy_kb_ids": [
+        "KB0500971",
+        "KB0500972"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "Onboarding"
+    },
+    "INC4729051": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC4829174": {
+      "correct_kb_ids": [
+        "KB0100139"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0485592": {
+      "correct_kb_ids": [
+        "KB0100385"
+      ],
+      "decoy_kb_ids": [
+        "KB0500219",
+        "KB0500220"
+      ],
+      "has_matching_kb": true,
+      "category": "Request",
+      "subcategory": "Hardware Request"
+    },
+    "INC0845721": {
+      "correct_kb_ids": [
+        "KB0100711"
+      ],
+      "decoy_kb_ids": [
+        "KB0500871",
+        "KB0500872"
+      ],
+      "has_matching_kb": true,
+      "category": "Database",
+      "subcategory": "Capacity"
+    },
+    "INC0427863": {
+      "correct_kb_ids": [
+        "KB0100646"
+      ],
+      "decoy_kb_ids": [
+        "KB0500741",
+        "KB0500742"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Server"
+    },
+    "INC3849261": {
+      "correct_kb_ids": [
+        "KB0100712"
+      ],
+      "decoy_kb_ids": [
+        "KB0500873",
+        "KB0500874"
+      ],
+      "has_matching_kb": true,
+      "category": "Database",
+      "subcategory": "Capacity"
+    },
+    "INC0459873": {
+      "correct_kb_ids": [
+        "KB0100605"
+      ],
+      "decoy_kb_ids": [
+        "KB0500659",
+        "KB0500660"
+      ],
+      "has_matching_kb": true,
+      "category": "Service Disruption",
+      "subcategory": "Capacity Issue"
+    },
+    "INC0829461": {
+      "correct_kb_ids": [
+        "KB0100530"
+      ],
+      "decoy_kb_ids": [
+        "KB0500509",
+        "KB0500510"
+      ],
+      "has_matching_kb": true,
+      "category": "Hardware",
+      "subcategory": "Storage"
+    },
+    "INC0049783": {
+      "correct_kb_ids": [
+        "KB0100337"
+      ],
+      "decoy_kb_ids": [
+        "KB0500123",
+        "KB0500124"
+      ],
+      "has_matching_kb": true,
+      "category": "Security",
+      "subcategory": "Suspicious Activity"
+    },
+    "INC3847612": {
+      "correct_kb_ids": [
+        "KB0100184"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Email"
+    },
+    "INC0835742": {
+      "correct_kb_ids": [
+        "KB0100182"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Email"
+    },
+    "INC0836912": {
+      "correct_kb_ids": [
+        "KB0100186"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Email"
+    },
+    "INC0458912": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Telephony/VoIP",
+      "subcategory": "Voicemail"
+    },
+    "INC0836491": {
+      "correct_kb_ids": [
+        "KB0100626"
+      ],
+      "decoy_kb_ids": [
+        "KB0500701",
+        "KB0500702"
+      ],
+      "has_matching_kb": true,
+      "category": "Network",
+      "subcategory": "DNS"
+    },
+    "INC0849173": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0834912": {
+      "correct_kb_ids": [
+        "KB0100298"
+      ],
+      "decoy_kb_ids": [
+        "KB0500045",
+        "KB0500046"
+      ],
+      "has_matching_kb": true,
+      "category": "Inquiry/Help",
+      "subcategory": "General"
+    },
+    "INC0458920": {
+      "correct_kb_ids": [
+        "KB0100396"
+      ],
+      "decoy_kb_ids": [
+        "KB0500241",
+        "KB0500242"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "SSO"
+    },
+    "INC4839207": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Password Reset"
+    },
+    "INC0548921": {
+      "correct_kb_ids": [
+        "KB0100187"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "Email"
+    },
+    "INC4829310": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Password Reset"
+    },
+    "INC0483917": {
+      "correct_kb_ids": [
+        "KB0100128"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Permission/Role"
+    },
+    "INC0845932": {
+      "correct_kb_ids": [
+        "KB0100178",
+        "KB0100392"
+      ],
+      "decoy_kb_ids": [
+        "KB0500233",
+        "KB0500234"
+      ],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC0459813": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC2847361": {
+      "correct_kb_ids": [
+        "KB0100402"
+      ],
+      "decoy_kb_ids": [
+        "KB0500253",
+        "KB0500254"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "Account Lockout"
+    },
+    "INC4729613": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Active Directory"
+    },
+    "INC4829351": {
+      "correct_kb_ids": [
+        "KB0100418"
+      ],
+      "decoy_kb_ids": [
+        "KB0500285",
+        "KB0500286"
+      ],
+      "has_matching_kb": true,
+      "category": "Identity/Access Management",
+      "subcategory": "MFA"
+    },
+    "INC0842965": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Account Lockout"
+    },
+    "INC0834967": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Identity/Access Management",
+      "subcategory": "Password Reset"
+    },
+    "INC1846392": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Software",
+      "subcategory": "Application"
+    },
+    "INC8347291": {
+      "correct_kb_ids": [
+        "KB0100176"
+      ],
+      "decoy_kb_ids": [],
+      "has_matching_kb": true,
+      "category": "Software",
+      "subcategory": "ERP"
+    },
+    "INC7429381": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "Request",
+      "subcategory": "Access Request"
+    },
+    "INC0931742": {
+      "correct_kb_ids": [],
+      "decoy_kb_ids": [],
+      "has_matching_kb": false,
+      "category": "SAP Support",
+      "subcategory": "ERP"
+    }
+  }
+}

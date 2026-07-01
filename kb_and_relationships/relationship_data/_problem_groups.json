@@ -1,0 +1,249 @@
+{
+  "timestamp": "2026-04-26T20:33:18.991893",
+  "total_groups": 10,
+  "total_incidents_in_groups": 60,
+  "problem_groups": [
+    {
+      "problem_id": "PRB0001",
+      "title": "Recurring: External attacker spoofed DocuSign branding and used a lookalike domain (docuslg",
+      "root_cause_summary": "External attacker spoofed DocuSign branding and used a lookalike domain (docuslgn-support[.]com) with URL redirection to a fake Microsoft 365 login page to harvest credentials; message bypassed initial filtering due to newly registered domain and clean sender reputation at time of delivery.",
+      "category": "Software",
+      "subcategory": "Permission/Role",
+      "affected_ci": "Microsoft Exchange Online",
+      "incident_ids": [
+        "INC0048721",
+        "INC0458721",
+        "INC0458932",
+        "INC0459183",
+        "INC0483921",
+        "INC0729483",
+        "INC0740621",
+        "INC0830942",
+        "INC0832741",
+        "INC0834721",
+        "INC0835174",
+        "INC0835742",
+        "INC0836421",
+        "INC0836492",
+        "INC0837461",
+        "INC0837462",
+        "INC0842391",
+        "INC0842713",
+        "INC0842716",
+        "INC0842731",
+        "INC0843761",
+        "INC0843921",
+        "INC0847392",
+        "INC2745931",
+        "INC2746381",
+        "INC2746391",
+        "INC2749136",
+        "INC2749513",
+        "INC2846391",
+        "INC2847361",
+        "INC2849137",
+        "INC3842751",
+        "INC3847291",
+        "INC3847612",
+        "INC4729183",
+        "INC4827391",
+        "INC4829136",
+        "INC4829137",
+        "INC4829317",
+        "INC4829351",
+        "INC5829314",
+        "INC8342751"
+      ],
+      "incident_count": 42,
+      "first_reported": "2026-03-17T10:22:00-06:00",
+      "last_reported": "2026-03-30T10:14:22-05:00",
+      "status": "known_error",
+      "permanent_fix": "",
+      "relationship_explanations": [
+        "Both report the same user’s Teams Meeting button missing in Outlook immediately after an Office update, with the add-in disabled via Outlook resiliency and resolved by re-enabling/clearing the block.",
+        "Both incidents stem from Modern Authentication being disabled/misconfigured (ADAL/registry settings) causing repeated Outlook password prompts after MFA enablement.",
+        "Both are HR reports of a DocuSign 'Shared Document' phishing email received around the same time with a lookalike domain leading to an M365 credential-harvest page and the same containment actions."
+      ]
+    },
+    {
+      "problem_id": "PRB0002",
+      "title": "Recurring: Recent SBC codec preference update prioritized Opus on the carrier-facing fax di",
+      "root_cause_summary": "Recent SBC codec preference update prioritized Opus on the carrier-facing fax dial-peer, causing some remote endpoints to reject the fax media negotiation during T.38 (SIP 488 Not Acceptable Here).",
+      "category": "Telephony/VoIP",
+      "subcategory": "VoIP",
+      "affected_ci": "sbc-voice-edge01",
+      "incident_ids": [
+        "INC0458763",
+        "INC0842719"
+      ],
+      "incident_count": 2,
+      "first_reported": "2026-03-24T10:58:00-07:00",
+      "last_reported": "2026-03-26T02:18:00-05:00",
+      "status": "known_error",
+      "permanent_fix": "",
+      "relationship_explanations": [
+        "Both incidents stem from the same SBC codec/T.38 configuration change (Opus prioritized / T.38 not enabled) causing SIP 488 failures on outbound fax calls, and the same SBC trunk/dial-peer fix applies."
+      ]
+    },
+    {
+      "problem_id": "PRB0003",
+      "title": "Recurring: Stale/invalid cached credentials in Windows Credential Manager for OneDrive/Offi",
+      "root_cause_summary": "Stale/invalid cached credentials in Windows Credential Manager for OneDrive/Office (post-password change) prevented the OneDrive sync client from authenticating, resulting in 0x8004de40 and blocking shared folder shortcut sync.",
+      "category": "Cloud",
+      "subcategory": "SaaS Application",
+      "affected_ci": "win11-lt-0423 (Windows 11 Enterprise) / OneDrive Sync Client",
+      "incident_ids": [
+        "INC0481732",
+        "INC0823741"
+      ],
+      "incident_count": 2,
+      "first_reported": "2026-03-26T10:14:00-05:00",
+      "last_reported": "2026-03-26T10:52:00-05:00",
+      "status": "known_error",
+      "permanent_fix": "",
+      "relationship_explanations": [
+        "Both OneDrive sync failures show the same 0x8004de40 error caused by stale cached OneDrive/M365 credentials after a password change and are resolved by clearing credentials and resetting/relinking OneDrive."
+      ]
+    },
+    {
+      "problem_id": "PRB0004",
+      "title": "Recurring: OneDrive Files On-Demand/Cloud Files API returning STATUS_CLOUD_FILE_NOT_AVAILAB",
+      "root_cause_summary": "OneDrive Files On-Demand/Cloud Files API returning STATUS_CLOUD_FILE_NOT_AVAILABLE (0x8007016A) for online-only placeholders in the Finance folder, causing Acrobat save/rename to fail and leaving file handles locked.",
+      "category": "Software",
+      "subcategory": "Application",
+      "affected_ci": "fin-lt-044 (Windows 11) - Acrobat Pro",
+      "incident_ids": [
+        "INC2741936",
+        "INC4729816"
+      ],
+      "incident_count": 2,
+      "first_reported": "2026-03-20T10:14:00-05:00",
+      "last_reported": "2026-03-24T10:18:00-05:00",
+      "status": "known_error",
+      "permanent_fix": "",
+      "relationship_explanations": [
+        "Both Acrobat save/rename failures stem from OneDrive Files On-Demand leaving folders as online-only placeholders (cloud file provider/permission state inconsistency)."
+      ]
+    },
+    {
+      "problem_id": "PRB0005",
+      "title": "Recurring: Recent role transport updated the composite role for warehouse clerks but did no",
+      "root_cause_summary": "Recent role transport updated the composite role for warehouse clerks but did not include authorization object M_EINK_FRG (release for purchasing documents) for plant 1200, causing release strategy execution to fail for affected users.",
+      "category": "Software",
+      "subcategory": "ERP",
+      "affected_ci": "sap-erp-prd",
+      "incident_ids": [
+        "INC0830041",
+        "INC0836471"
+      ],
+      "incident_count": 2,
+      "first_reported": "2026-03-24T10:44:00-07:00",
+      "last_reported": "2026-03-26T10:22:00-07:00",
+      "status": "known_error",
+      "permanent_fix": "",
+      "relationship_explanations": [
+        "Both PO release failures are caused by missing/removed SAP authorization object M_EINK_FRG in user roles (plant-specific restrictions differ but underlying cause is the same)."
+      ]
+    },
+    {
+      "problem_id": "PRB0006",
+      "title": "Recurring: A recent security/authorization update changed the SU24 default for the ME21N au",
+      "root_cause_summary": "A recent security/authorization update changed the SU24 default for the ME21N authorization object controlling vendor master/partner function changes, removing the required activity from the buyer role. This caused SAP to block partner/contact updates during PO processing with message 06 305.",
+      "category": "Software",
+      "subcategory": "ERP",
+      "affected_ci": "sap-erp-prd (ECC) - Procurement",
+      "incident_ids": [
+        "INC0836142",
+        "INC4839201"
+      ],
+      "incident_count": 2,
+      "first_reported": "2026-03-23T10:14:00-05:00",
+      "last_reported": "2026-03-25T09:02:14-05:00",
+      "status": "known_error",
+      "permanent_fix": "",
+      "relationship_explanations": [
+        "Both MFA failures were caused by ~6-minute device clock drift from disabled automatic time/time-zone settings, fixed by re-enabling time sync (and Authenticator resync/reregistration)."
+      ]
+    },
+    {
+      "problem_id": "PRB0007",
+      "title": "Recurring: Corrupted OneDrive local sync cache combined with a large backlog (~18k files) t",
+      "root_cause_summary": "Corrupted OneDrive local sync cache combined with a large backlog (~18k files) triggered sustained high disk I/O from OneDrive.exe at user logon, causing Windows shell and apps to hang.",
+      "category": "Hardware",
+      "subcategory": "Laptop",
+      "affected_ci": "l-phx1-lt0351",
+      "incident_ids": [
+        "INC0451732",
+        "INC3847261"
+      ],
+      "incident_count": 2,
+      "first_reported": "2026-03-26T10:14:00-07:00",
+      "last_reported": "2026-03-26T10:58:00-05:00",
+      "status": "known_error",
+      "permanent_fix": "",
+      "relationship_explanations": [
+        "Both are driven by OneDrive sync database/cache corruption leading to excessive local OneDrive activity (backlog/rehydration) and resulting performance/disk-space issues."
+      ]
+    },
+    {
+      "problem_id": "PRB0008",
+      "title": "Recurring: Laptop received an older Type 3 Canon driver via legacy print server driver mapp",
+      "root_cause_summary": "Laptop received an older Type 3 Canon driver via legacy print server driver mapping; Windows 11 client blocked the driver package during point-and-print, causing jobs to fail locally with 0x0000007c until a compatible Type 4 driver was used.",
+      "category": "Printing",
+      "subcategory": "Network Printer",
+      "affected_ci": "lt-grcs-priya-014 (Windows 11)",
+      "incident_ids": [
+        "INC0844123",
+        "INC4738201"
+      ],
+      "incident_count": 2,
+      "first_reported": "2026-03-24T11:12:00-04:00",
+      "last_reported": "2026-03-26T09:24:00-07:00",
+      "status": "known_error",
+      "permanent_fix": "",
+      "relationship_explanations": [
+        "Both printing failures stem from Windows 11 point-and-print pulling/using incompatible legacy Type 3 drivers and are resolved by switching to approved Type 4 drivers and cleaning stale packages."
+      ]
+    },
+    {
+      "problem_id": "PRB0009",
+      "title": "Recurring: Vendor master import on 2026-03-27 inserted a second active vendor row with the ",
+      "root_cause_summary": "Vendor master import on 2026-03-27 inserted a second active vendor row with the same normalized vendor_tax_id due to a missing unique constraint on (normalized_tax_id, country_code) in the staging-to-master merge procedure.",
+      "category": "Database",
+      "subcategory": "Data Integrity",
+      "affected_ci": "compliance-db-prod01",
+      "incident_ids": [
+        "INC0458732",
+        "INC0483721"
+      ],
+      "incident_count": 2,
+      "first_reported": "2026-03-26T10:22:00-07:00",
+      "last_reported": "2026-03-27T10:18:00-05:00",
+      "status": "known_error",
+      "permanent_fix": "",
+      "relationship_explanations": [
+        "Both issues stem from outdated Dell WD19-family dock firmware causing device negotiation/enumeration failures, and updating dock firmware (plus related drivers) resolves both."
+      ]
+    },
+    {
+      "problem_id": "PRB0010",
+      "title": "Recurring: ACH reversal repost created a duplicate remittance allocation in TMS (two paymen",
+      "root_cause_summary": "ACH reversal repost created a duplicate remittance allocation in TMS (two payment_application records tied to the same remittance_id) due to a failed prior sync that did not clear the original allocation when the reversal posted.",
+      "category": "Software",
+      "subcategory": "Application",
+      "affected_ci": "tms-app-prod01",
+      "incident_ids": [
+        "INC0458392",
+        "INC0741926"
+      ],
+      "incident_count": 2,
+      "first_reported": "2026-03-16T10:12:00-04:00",
+      "last_reported": "2026-03-26T10:34:00-05:00",
+      "status": "known_error",
+      "permanent_fix": "",
+      "relationship_explanations": [
+        "Both failures stem from SFTP host key rotation leaving integrations pinned to the old known_hosts fingerprint, causing host key verification failures until the new key was deployed."
+      ]
+    }
+  ]
+}

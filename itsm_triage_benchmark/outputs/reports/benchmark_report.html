@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html><head>
+<meta charset='utf-8'>
+<title>ITSM Static Triage Benchmark Report</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         max-width: 1200px; margin: 0 auto; padding: 20px; background: #f5f5f5; }
+  h1 { color: #1a1a2e; border-bottom: 3px solid #16213e; padding-bottom: 10px; }
+  h2 { color: #16213e; margin-top: 30px; }
+  h3 { color: #0f3460; }
+  table { border-collapse: collapse; width: 100%; margin: 15px 0; background: white;
+          box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  th { background: #16213e; color: white; padding: 10px 12px; text-align: left; }
+  td { padding: 8px 12px; border-bottom: 1px solid #eee; }
+  tr:hover { background: #f0f4ff; }
+  .metric-good { color: #27ae60; font-weight: bold; }
+  .metric-warn { color: #f39c12; font-weight: bold; }
+  .metric-bad { color: #e74c3c; font-weight: bold; }
+  .card { background: white; border-radius: 8px; padding: 20px; margin: 15px 0;
+          box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+  .timestamp { color: #888; font-size: 0.9em; }
+</style>
+</head><body>
+<h1>ITSM Static Triage Benchmark</h1>
+<p class='timestamp'>Generated: 2026-02-25T09:33:12.345159</p>
+<div class='card'><h2>Summary</h2>
+<table border="1" class="dataframe summary">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>cate_total_samples</th>
+      <th>cate_valid_predictions</th>
+      <th>cate_error_count</th>
+      <th>cate_parse_rate</th>
+      <th>cate_accuracy</th>
+      <th>cate_macro_f1</th>
+      <th>cate_weighted_f1</th>
+      <th>cate_cohens_kappa</th>
+      <th>prio_total_samples</th>
+      <th>prio_valid_predictions</th>
+      <th>prio_error_count</th>
+      <th>prio_parse_rate</th>
+      <th>prio_accuracy</th>
+      <th>prio_macro_f1</th>
+      <th>prio_weighted_f1</th>
+      <th>prio_cohens_kappa</th>
+      <th>prio_off_by_one_accuracy</th>
+      <th>prio_critical_error_rate</th>
+      <th>assi_total_samples</th>
+      <th>assi_valid_predictions</th>
+      <th>assi_error_count</th>
+      <th>assi_parse_rate</th>
+      <th>assi_accuracy</th>
+      <th>assi_macro_f1</th>
+      <th>assi_weighted_f1</th>
+      <th>assi_top_3_accuracy</th>
+      <th>assi_reassignment_rate</th>
+      <th>resp_total_samples</th>
+      <th>resp_valid_predictions</th>
+      <th>resp_error_count</th>
+      <th>resp_rouge_l_precision</th>
+      <th>resp_rouge_l_recall</th>
+      <th>resp_rouge_l_f1</th>
+      <th>resp_bertscore_precision</th>
+      <th>resp_bertscore_recall</th>
+      <th>resp_bertscore_f1</th>
+      <th>resp_semantic_similarity</th>
+      <th>composite_score</th>
+      <th>avg_consistency</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>gpt-5.2</td>
+      <td>36</td>
+      <td>36</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.7500</td>
+      <td>0.7399</td>
+      <td>0.7720</td>
+      <td>0.7057</td>
+      <td>36</td>
+      <td>36</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.5000</td>
+      <td>0.4253</td>
+      <td>0.4032</td>
+      <td>0.2594</td>
+      <td>1.0000</td>
+      <td>0.0000</td>
+      <td>36</td>
+      <td>36</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.6111</td>
+      <td>0.6042</td>
+      <td>0.5666</td>
+      <td>0.6111</td>
+      <td>0.3889</td>
+      <td>36</td>
+      <td>36</td>
+      <td>0</td>
+      <td>0.2196</td>
+      <td>0.2092</td>
+      <td>0.2005</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.0000</td>
+      <td>0.5142</td>
+      <td>0.9722</td>
+    </tr>
+    <tr>
+      <td>gpt-4.1</td>
+      <td>36</td>
+      <td>33</td>
+      <td>3</td>
+      <td>0.9167</td>
+      <td>0.7879</td>
+      <td>0.6825</td>
+      <td>0.8268</td>
+      <td>0.7497</td>
+      <td>36</td>
+      <td>36</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.4722</td>
+      <td>0.4181</td>
+      <td>0.3913</td>
+      <td>0.2210</td>
+      <td>1.0000</td>
+      <td>0.0000</td>
+      <td>36</td>
+      <td>33</td>
+      <td>3</td>
+      <td>0.9167</td>
+      <td>0.6061</td>
+      <td>0.6161</td>
+      <td>0.5234</td>
+      <td>0.6061</td>
+      <td>0.3939</td>
+      <td>36</td>
+      <td>32</td>
+      <td>4</td>
+      <td>0.2177</td>
+      <td>0.2604</td>
+      <td>0.2361</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.0000</td>
+      <td>0.5239</td>
+      <td>0.9074</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<div class='card'><h2>Model: gpt-5.2</h2>
+<h3>Task: categorization</h3>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>parse_rate</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>weighted_f1</th>
+      <th>cohens_kappa</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>36</td>
+      <td>36</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.7500</td>
+      <td>0.7399</td>
+      <td>0.7720</td>
+      <td>0.7057</td>
+    </tr>
+  </tbody>
+</table>
+<h4>By Difficulty</h4>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>difficulty</th>
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>parse_rate</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>weighted_f1</th>
+      <th>cohens_kappa</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>easy</td>
+      <td>34</td>
+      <td>34</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.7353</td>
+      <td>0.6552</td>
+      <td>0.7782</td>
+      <td>0.6836</td>
+    </tr>
+    <tr>
+      <td>medium</td>
+      <td>2</td>
+      <td>2</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Task: priority_assignment</h3>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>parse_rate</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>weighted_f1</th>
+      <th>cohens_kappa</th>
+      <th>off_by_one_accuracy</th>
+      <th>critical_error_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>36</td>
+      <td>36</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.5000</td>
+      <td>0.4253</td>
+      <td>0.4032</td>
+      <td>0.2594</td>
+      <td>1.0000</td>
+      <td>0.0000</td>
+    </tr>
+  </tbody>
+</table>
+<h4>By Difficulty</h4>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>difficulty</th>
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>parse_rate</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>weighted_f1</th>
+      <th>cohens_kappa</th>
+      <th>off_by_one_accuracy</th>
+      <th>critical_error_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>easy</td>
+      <td>34</td>
+      <td>34</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.4706</td>
+      <td>0.4099</td>
+      <td>0.3690</td>
+      <td>0.2273</td>
+      <td>1.0000</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <td>medium</td>
+      <td>2</td>
+      <td>2</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>0.0000</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Task: assignment_group_routing</h3>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>parse_rate</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>weighted_f1</th>
+      <th>top_3_accuracy</th>
+      <th>reassignment_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>36</td>
+      <td>36</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.6111</td>
+      <td>0.6042</td>
+      <td>0.5666</td>
+      <td>0.6111</td>
+      <td>0.3889</td>
+    </tr>
+  </tbody>
+</table>
+<h4>By Difficulty</h4>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>difficulty</th>
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>parse_rate</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>weighted_f1</th>
+      <th>top_3_accuracy</th>
+      <th>reassignment_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>easy</td>
+      <td>34</td>
+      <td>34</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.6176</td>
+      <td>0.5753</td>
+      <td>0.5832</td>
+      <td>0.6176</td>
+      <td>0.3824</td>
+    </tr>
+    <tr>
+      <td>medium</td>
+      <td>2</td>
+      <td>2</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.5000</td>
+      <td>0.3333</td>
+      <td>0.5000</td>
+      <td>0.5000</td>
+      <td>0.5000</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Task: response_generation</h3>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>rouge_l_precision</th>
+      <th>rouge_l_recall</th>
+      <th>rouge_l_f1</th>
+      <th>bertscore_precision</th>
+      <th>bertscore_recall</th>
+      <th>bertscore_f1</th>
+      <th>semantic_similarity</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>36</td>
+      <td>36</td>
+      <td>0</td>
+      <td>0.2196</td>
+      <td>0.2092</td>
+      <td>0.2005</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.0000</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Consistency Analysis</h3>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>task</th>
+      <th>consistency_rate</th>
+      <th>avg_pairwise_agreement</th>
+      <th>flip_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>categorization</td>
+      <td>0.9444</td>
+      <td>0.9630</td>
+      <td>0.0556</td>
+    </tr>
+    <tr>
+      <td>priority_assignment</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <td>assignment_group_routing</td>
+      <td>0.9722</td>
+      <td>0.9815</td>
+      <td>0.0278</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<div class='card'><h2>Model: gpt-4.1</h2>
+<h3>Task: categorization</h3>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>parse_rate</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>weighted_f1</th>
+      <th>cohens_kappa</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>36</td>
+      <td>33</td>
+      <td>3</td>
+      <td>0.9167</td>
+      <td>0.7879</td>
+      <td>0.6825</td>
+      <td>0.8268</td>
+      <td>0.7497</td>
+    </tr>
+  </tbody>
+</table>
+<h4>By Difficulty</h4>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>difficulty</th>
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>parse_rate</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>weighted_f1</th>
+      <th>cohens_kappa</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>easy</td>
+      <td>34</td>
+      <td>31</td>
+      <td>3</td>
+      <td>0.9118</td>
+      <td>0.8065</td>
+      <td>0.7347</td>
+      <td>0.8479</td>
+      <td>0.7672</td>
+    </tr>
+    <tr>
+      <td>medium</td>
+      <td>2</td>
+      <td>2</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.5000</td>
+      <td>0.3333</td>
+      <td>0.5000</td>
+      <td>0.3333</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Task: priority_assignment</h3>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>parse_rate</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>weighted_f1</th>
+      <th>cohens_kappa</th>
+      <th>off_by_one_accuracy</th>
+      <th>critical_error_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>36</td>
+      <td>36</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.4722</td>
+      <td>0.4181</td>
+      <td>0.3913</td>
+      <td>0.2210</td>
+      <td>1.0000</td>
+      <td>0.0000</td>
+    </tr>
+  </tbody>
+</table>
+<h4>By Difficulty</h4>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>difficulty</th>
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>parse_rate</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>weighted_f1</th>
+      <th>cohens_kappa</th>
+      <th>off_by_one_accuracy</th>
+      <th>critical_error_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>easy</td>
+      <td>34</td>
+      <td>34</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.4706</td>
+      <td>0.4099</td>
+      <td>0.3690</td>
+      <td>0.2273</td>
+      <td>1.0000</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <td>medium</td>
+      <td>2</td>
+      <td>2</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>0.5000</td>
+      <td>0.3333</td>
+      <td>0.5000</td>
+      <td>0.3333</td>
+      <td>1.0000</td>
+      <td>0.0000</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Task: assignment_group_routing</h3>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>parse_rate</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>weighted_f1</th>
+      <th>top_3_accuracy</th>
+      <th>reassignment_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>36</td>
+      <td>33</td>
+      <td>3</td>
+      <td>0.9167</td>
+      <td>0.6061</td>
+      <td>0.6161</td>
+      <td>0.5234</td>
+      <td>0.6061</td>
+      <td>0.3939</td>
+    </tr>
+  </tbody>
+</table>
+<h4>By Difficulty</h4>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>difficulty</th>
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>parse_rate</th>
+      <th>accuracy</th>
+      <th>macro_f1</th>
+      <th>weighted_f1</th>
+      <th>top_3_accuracy</th>
+      <th>reassignment_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>easy</td>
+      <td>34</td>
+      <td>31</td>
+      <td>3</td>
+      <td>0.9118</td>
+      <td>0.5806</td>
+      <td>0.5277</td>
+      <td>0.5088</td>
+      <td>0.5806</td>
+      <td>0.4194</td>
+    </tr>
+    <tr>
+      <td>medium</td>
+      <td>2</td>
+      <td>2</td>
+      <td>0</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>0.0000</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Task: response_generation</h3>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>total_samples</th>
+      <th>valid_predictions</th>
+      <th>error_count</th>
+      <th>rouge_l_precision</th>
+      <th>rouge_l_recall</th>
+      <th>rouge_l_f1</th>
+      <th>bertscore_precision</th>
+      <th>bertscore_recall</th>
+      <th>bertscore_f1</th>
+      <th>semantic_similarity</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>36</td>
+      <td>32</td>
+      <td>4</td>
+      <td>0.2177</td>
+      <td>0.2604</td>
+      <td>0.2361</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0.0000</td>
+    </tr>
+  </tbody>
+</table>
+<h3>Consistency Analysis</h3>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>task</th>
+      <th>consistency_rate</th>
+      <th>avg_pairwise_agreement</th>
+      <th>flip_rate</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>categorization</td>
+      <td>0.8889</td>
+      <td>0.9630</td>
+      <td>0.1111</td>
+    </tr>
+    <tr>
+      <td>priority_assignment</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>0.0000</td>
+    </tr>
+    <tr>
+      <td>assignment_group_routing</td>
+      <td>0.8333</td>
+      <td>0.9259</td>
+      <td>0.1667</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+<div class='card'><h2>Composite Triage Scores</h2>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>model</th>
+      <th>composite_score</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>gpt-4.1</td>
+      <td>0.5239</td>
+    </tr>
+    <tr>
+      <td>gpt-5.2</td>
+      <td>0.5142</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</body></html>

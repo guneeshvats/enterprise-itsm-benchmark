@@ -1,0 +1,470 @@
+[
+  {
+    "incident_number": "SINC0000001",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Application Support reviewed the Customer Portal authentication logs on WEB-CLUSTER-01 and found repeated SAML assertion validation failures for impacted users. The failures correlated with a recent identity-provider claim mapping update that introduced a group value containing a semicolon character. The portal\u2019s SAML claim-to-role parser treated the semicolon as a delimiter and produced an invalid role list, causing the application to reject the session during token-to-claims translation and redirect back to login.\n\nActions taken:\n1) Confirmed issue by reproducing with test account USER12345 assigned to the same Finance role group; observed identical redirect loop.\n2) Captured SAML response and compared working vs failing users; identified differing group claim format.\n3) Updated the portal SAML role-mapping configuration to use the correct delimiter and enabled URL-safe decoding for the group claim.\n4) Cleared cached metadata and restarted the portal auth module on WEB-CLUSTER-01 to reload the updated mapping.\n5) Validated successful login for affected users and confirmed access to invoice approval and document upload functions.\n\nUser confirmed service restored. Monitoring shows authentication success rates returned to baseline."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000002",
+    "difficulty": "medium",
+    "ground_truth": {
+      "resolution_notes": "Reviewed dbo.DimCustomer and confirmed 2,184 CustomerNumber values had multiple rows flagged as current (IsCurrent=1), causing many-to-many joins into the revenue fact view. Traced the condition to the ETL upsert stored procedure (dbo.usp_DimCustomer_Upsert) which used MERGE with an incomplete match predicate (matched on CustomerNumber only) and did not enforce a single-current-row rule when source records arrived with NULL EffectiveEndDate.\n\nImplemented a permanent fix in two parts: (1) corrected the MERGE logic to match on CustomerNumber + SourceSystem and to explicitly close out the prior current row (set EffectiveEndDate to DATEADD(day,-1,@AsOfDate) and IsCurrent=0) before inserting the new row; (2) added a filtered unique index to prevent multiple current rows per business key: UNIQUE (CustomerNumber, SourceSystem) WHERE IsCurrent = 1.\n\nPerformed data remediation by identifying duplicates, selecting the most recent row by EffectiveStartDate as the current record, and updating older \u201ccurrent\u201d rows to IsCurrent=0 with appropriate EffectiveEndDate. Rebuilt impacted reporting views/materialized aggregates and validated totals against the source extract. Finance confirmed dashboard counts and revenue totals align with expected values after refresh."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000003",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Reviewed application logs on APP-HOST-03 and identified repeated failures in the Excel export endpoint during large dataset exports. The export job was throwing a \"System.IO.IOException: The file exists\" error when attempting to create a temporary .xlsx file under the application temp directory. Investigation showed the temp directory contained thousands of stale export files and several files with identical names due to a naming collision in the export module (timestamp precision to seconds).\n\nImplemented a permanent fix by updating the export configuration to use a GUID-based filename pattern and enabling automatic cleanup of temp export files older than 24 hours via the application\u2019s scheduled maintenance task. Cleared the existing stale files to restore capacity and prevent collisions. Restarted the application export worker service to ensure the new configuration loaded.\n\nValidated the fix by reproducing the export with a test report exceeding 3,000 rows and confirming a successful download of a non-empty .xlsx file. User Jane Doe confirmed exports now complete successfully for the month-end report. No further errors observed in logs after remediation."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000004",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Validated request details and confirmed the target path is managed through the SFTP access control groups tied to the File Sharing Platform. Checked current membership for user ID jdoe and confirmed the user was not in the payroll vendor inbound read group.\n\nConfirmed folder ownership and required role with the folder owner distribution list and verified that read-only access is appropriate for the inbound directory. Added user jdoe to security group SG-SFTP-PAYROLL-INBOUND-RO, which maps to POSIX ACLs on /inbound/payroll_vendor with r-x permissions and no write/delete rights.\n\nTriggered directory permission sync job on APP-HOST-03 and verified group propagation in the IAM directory. Tested access using a service validation account and confirmed directory listing and download permissions are functioning as expected.\n\nNotified the user to log out and reconnect to refresh group membership. User confirmed successful access and ability to download the latest payroll export file. Ticket closed as permanently resolved."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000005",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "On-site inspection performed at Building B - Floor 5 north stairwell door. Verified symptom: valid badges intermittently denied with red LED and double-beep. Checked door hardware; strike and door closer operating correctly when commanded. Connected to access control panel ACS-PANEL-01 and reviewed event history; observed repeated \"Reader Tamper/Comms\" and \"Offline/Online\" transitions for Reader-05 at the times reported.\n\nOpened reader junction box above the door and found the reader cable shield/drain wire contacting the data pair termination due to a loose strain relief. This likely introduced intermittent noise on the Wiegand/OSDP line when the door vibrated, causing brief reader communication drops. Re-terminated the reader wiring, applied proper ferrules, secured strain relief, and re-dressed cable to maintain separation between shield and data conductors. Cleaned corrosion from one terminal and replaced the terminal block section.\n\nAfter repair, performed 15 consecutive badge reads with three different badges and confirmed consistent green LED, single-beep, and successful unlock each time. Monitored panel logs for 20 minutes; no further reader offline/tamper events observed. User notified and confirmed normal operation."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000006",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Confirmed in identity admin console that user jdoe password reset completed successfully and account was not locked. Determined the laptop was likely using cached credentials and could not reach the domain at the logon screen (no pre-logon VPN). Guided the user to connect the device to a stable network and use the \"Other user\" sign-in option with the format COMPANY\\\\jdoe and the newly set password. After continued failure, provided a supported workaround: had the user sign in using cached credentials (last known working password) while connected to the internet, then immediately connect to VPN and perform a credential refresh by locking/unlocking the workstation and signing out/in once. Once connected to VPN, forced a policy update and credential sync (gpupdate /force) and verified the user could then sign in using the new password after a reboot. User confirmed successful Windows sign-in and access to corporate resources. Advised user to allow 10\u201315 minutes after future password changes and to be on VPN before the next reboot to ensure cached credentials update."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000007",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Validated the issue by reproducing checkout failure and confirming 502 responses at the application gateway. Reviewed gateway and application logs and identified repeated upstream timeouts to the checkout API due to exhausted database connection pool on the order service. The order service was holding connections open after payment authorization, causing new checkout requests to queue and eventually time out at the gateway.\n\nMitigation was applied by temporarily increasing the order service DB connection pool limits and restarting the affected order-service pods to immediately release stuck connections. After service stabilization, a permanent fix was implemented by deploying a configuration change to reduce connection max lifetime and enable aggressive connection leak detection, along with a code-level hotfix to ensure DB connections are closed on exception paths during payment callback handling.\n\nPost-fix validation included multiple successful end-to-end checkouts, confirmation that order records were created, and monitoring of 5xx rates returning to baseline. Finance was advised to void duplicate authorizations where applicable; logs were used to identify impacted authorization IDs for reconciliation."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000008",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "CRM Support reviewed Salesforce setup for Email-to-Case and validated the routing address and queue configuration were unchanged. In Email-to-Case logs, multiple inbound messages were queued but not completing. Investigation found the Case auto-response email template referenced a retired Visualforce component, causing the auto-response generation to fail and halting processing for the inbound email transaction.\n\nActions taken:\n1) Confirmed issue by sending a test email from user1@company.com; message appeared in Email-to-Case as \u201cProcessing\u201d and did not create a Case.\n2) Checked Salesforce debug logs for the Email-to-Case user and observed template rendering failures.\n3) Updated the auto-response rule to use the standard \u201cCase_AutoResponse_Default\u201d template and removed the retired component reference.\n4) Reprocessed queued Email-to-Case items from the monitoring page and validated new inbound emails create Cases immediately.\n5) Performed end-to-end validation: inbound email created Case, auto-response sent, and assignment rules routed to the correct queue.\n\nUser confirmed new emails are now generating Cases and the backlog was processed successfully."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000010",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Verified the user\u2019s account status and confirmed no active MFA device was registered for VPN authentication due to a prior device replacement. Guided the user through the MFA self-service reset process and cleared existing stale MFA registrations. Re-enrolled a new authenticator method by generating a new QR enrollment and validating time sync on the user\u2019s mobile device.\n\nSteps performed:\n1) Confirmed user identity per support procedure and checked authentication portal for registered factors.\n2) Revoked the old authenticator registration and initiated MFA re-enrollment.\n3) Provided instructions to install the authenticator app and scan the new QR code.\n4) Tested both push and one-time passcode (OTP) methods; OTP succeeded immediately.\n5) Had the user retry VPN login; connection completed successfully and user reached internal resources.\n\nDocumented the self-service MFA reset steps and shared the internal KB reference for future device replacement scenarios. User confirmed VPN access restored on the replacement laptop and no further assistance needed."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000011",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Provisioned SFTP access and restricted directory per request. Created folder structure /finance/exports/monthly on the SFTP service host and applied ownership and permissions to enforce least privilege. Created service account \"finance_sftp\" with SFTP-only restrictions (no interactive shell) and chroot to /finance to prevent navigation outside the approved path. Added Finance analysts group as read-only on /finance/exports/monthly and granted the automation account read/write on the same directory.\n\nValidated end-to-end connectivity from APP-HOST-03 (10.0.0.50) using key-based authentication. Confirmed the automation account can upload a test file and that Finance analysts can list and download but cannot modify or delete files. Updated internal documentation and provided the connection details and folder path to the requester via the ticket comments. No workaround required as the request was implemented as a permanent configuration."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000012",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Reviewed CRM application logs and API gateway metrics during the reported window and confirmed repeated 504 responses on the export endpoint (/api/export/opportunities). The export service was generating long-running queries after the new filter option was enabled, resulting in database scans and exceeding the gateway timeout. We identified that the export query plan stopped using an existing composite index when the optional \u201cInclude archived owners\u201d parameter was present, causing significantly higher execution time for large datasets.\n\nImplemented a permanent fix by updating the export query to apply the archived-owner condition using a sargable predicate and added a supporting composite index on the Opportunities table (OwnerStatus, Stage, LastUpdated) to restore efficient filtering. Deployed the change to the export microservice and ran a controlled test export of ~5,200 rows, which completed in ~18 seconds with successful CSV download. Confirmed with the user that exports now complete for their standard filters and row counts. Monitoring was left in place for 24 hours to verify no recurrence and to track export duration and error rates."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000013",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Verified the user\u2019s access path and confirmed the issue was authorization-related (not a browser/session problem). Checked identity group assignments and found Jane Doe was added to the general Customer Portal users group but not to the analytics viewer role group required for the Analytics module. Added the user to the \"CP-ANALYTICS-VIEWER\" group and validated that the application role mapping in the portal reflects this group for the \"Analytics Viewer\" role.\n\nForced a token refresh by having the user sign out completely, close the browser, and sign back in. Confirmed the user can now open the Analytics page, view the Finance reporting workspace dashboards, and export reports as CSV. Confirmed no administrative features (dashboard edit/manage) are visible, matching the requested least-privilege access.\n\nDocumented the access grant and notified the requester and affected user. No workaround required after role assignment correction."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000014",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Verified the request details and confirmed the target resource is the SharePoint Online site \u201cFinance Close Hub.\u201d Checked current access and confirmed affected_user was not a member of any site-level SharePoint groups and did not have direct permissions. Confirmed manager approval was attached to the request record per access policy.\n\nAdded Jane Doe to the Azure AD security group \u201cFIN-CLOSE-READERS,\u201d which is mapped to the SharePoint site Visitors group (read-only). Validated group membership in Entra ID and confirmed the SharePoint permission mapping via site permissions. Triggered an Azure AD group membership re-evaluation by removing and re-adding the user to the group to ensure immediate propagation.\n\nAsked the user to sign out of Microsoft 365, close the browser, and sign back in using an InPrivate/Incognito session. User re-tested the direct site URL and confirmed successful access to the site home page, document library, and the \u201cFY Close Calendar\u201d list. Confirmed the user can download files but cannot edit, upload, or delete content, matching the requested read-only scope.\n\nDocumented access granted, notified the requester, and closed the ticket after user confirmation."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000015",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Confirmed issue was limited to remote users on the Standard Remote Access VPN profile and correlated user timestamps with monitoring alerts. Reviewed VPN gateway configuration and identified the DHCP/DNS options for the VPN address pool included a deprecated DNS server (172.16.0.25) as primary with the correct DNS (10.0.0.50) as secondary. During periods of packet loss to 172.16.0.25, clients experienced DNS timeouts and application failures even though the tunnel remained established.\n\nUpdated VPN pool DNS settings to use 10.0.0.50 as primary and removed the deprecated DNS entry. Flushed DNS cache on the VPN gateway where applicable and forced a profile update by disconnecting/reconnecting impacted test sessions. Validated resolution by running nslookup and internal URL access tests from a test VPN client and from the affected user\u2019s device after reconnect. Monitored for 30 minutes post-change; DNS latency returned to normal and no further reconnect events were observed. User confirmed stable access to internal resources and no additional drops."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000016",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Validated symptoms by reproducing in Notepad: scanner would beep but no keystrokes were registered after several minutes of use. Checked Device Manager and found the scanner remained enumerated under Human Interface Devices while input was not delivered. Identified the scanner was connected via the monitor stand\u2019s integrated USB hub. Swapped the connection to a direct USB port on the workstation and issue stopped.\n\nTo prevent recurrence, adjusted Windows USB power management: disabled 'Allow the computer to turn off this device to save power' on relevant USB Root Hub/Generic USB Hub entries and disabled USB selective suspend in the active power plan for this workstation. Verified stable scanning for 20+ minutes including after locking/unlocking and a short sleep/wake cycle. Documented that the monitor hub is for low-power peripherals and should not be used for the scanner. User confirmed normal operation in the receiving screen."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000017",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Created the shared mailbox \"AP Vendor Inquiries\" (ap-vendors@company.com) in the production email tenant and verified it is visible in the Global Address List. Assigned requested permissions: Full Access granted to John Smith, Emily Davis, and Sarah Brown; Send As granted to John Smith and Emily Davis. Confirmed no Send on Behalf delegation was applied.\n\nEnabled external sender delivery (default for shared mailboxes) and confirmed the mailbox is not restricted by a mail flow rule. Configured the after-hours automatic reply text provided by the requester for external and internal senders. Validated mailbox provisioning status and performed a test message from an external-style test account (user1@company.com) to confirm receipt and auto-reply behavior.\n\nAdvised requester that permission and auto-mapping changes can take 30\u201360 minutes to propagate to Outlook desktop clients; Outlook on the web should reflect access sooner. Requested users were instructed to restart Outlook or remove/re-add the mailbox if it does not appear after propagation. Ticket resolved after requester confirmed visibility and Send As functionality."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000018",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Connected with the user and validated that the issue was isolated to a shared mailbox in Outlook Desktop while primary mailbox search worked. Verified Windows Search service was running and Outlook indexing status showed the shared mailbox items were not fully indexed. Confirmed the shared mailbox had recently been set to cache locally, which can lead to incomplete/incorrect index after profile sync changes.\n\nImplemented a permanent fix by clearing and rebuilding the Windows Search index for Outlook and forcing Outlook to re-register with the indexer. Steps performed: closed Outlook; opened Control Panel > Indexing Options > Advanced > Rebuild; then in Outlook, ensured the shared mailbox was included in cached content and allowed time for initial synchronization. After index rebuild began, reopened Outlook and verified indexing progress decreased to 0 items remaining. Performed multiple test searches (subject keywords and sender names) in the shared mailbox Inbox and subfolders; results returned correctly.\n\nUser confirmed search works as expected. Advised leaving Outlook open on a stable network connection until indexing completes after large mailbox changes and to report if indexing stalls again."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000019",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Validated issue by confirming the laptop showed \"Plugged in, not charging\" and battery remained capped at 7% both on dock power and direct AC adapter. Checked BIOS/UEFI battery status to rule out OS-only reporting issue; BIOS also indicated AC detected but no active charging.\n\nPerformed power subsystem reset: shut down system, disconnected AC, held power button for 20 seconds, reconnected AC, and booted. Updated system firmware/BIOS and USB-C/PD controller firmware to current approved versions using the enterprise update utility. Removed and reinstalled the ACPI battery driver by uninstalling \"Microsoft ACPI-Compliant Control Method Battery\" in Device Manager and rebooting to force driver re-detection.\n\nTested with known-good 65W USB-C adapter and known-good dock to rule out insufficient power delivery. Charging behavior did not improve and battery still failed to accept charge above 7%. Generated Windows battery report which showed significantly reduced full charge capacity and recent rapid discharge events.\n\nDetermined battery failure and replaced the internal battery module per hardware maintenance procedure. Post-replacement, laptop charged normally to 100%, Windows no longer displayed \"not charging,\" and the user confirmed normal runtime during a 30-minute unplugged test. Ticket resolved after user confirmation."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000020",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Validated issue via remote session and confirmed SSO login completed but timesheet API calls returned HTTP 403. Reviewed application audit logs on APP-HOST-03 and found the user\u2019s profile mapped to role \"TIME_ENTRY_VIEW\" but missing \"TIME_ENTRY_USER\" entitlement required for /api/timesheets/current. Cross-checked identity attributes received from SSO (groups claim) and found the user was not included in the \"TimeEntry-Users\" group due to an outdated provisioning rule tied to the user\u2019s previous worker type.\n\nUpdated the provisioning mapping in the identity connector to include full-time employees in the \"TimeEntry-Users\" group and triggered an on-demand sync for the affected user (USER12345). After sync completion (~5 minutes), confirmed the user\u2019s group membership updated and re-tested in Edge: timesheet grid populated normally and Submit button enabled. Asked user to sign out/in to refresh token; post-login API calls returned HTTP 200 and no errors in console. Monitored application logs for 15 minutes; no further 403 responses for the user. Documented the fix and requested IAM team review the rule to prevent recurrence for future conversions."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000021",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Validated the user\u2019s VPN session was establishing successfully on the gateway and that authentication was completing without errors. Reviewed the client-side routing table while connected and confirmed that expected internal routes (10.20.0.0/16 and 172.16.50.0/24) were missing, causing traffic to follow the local default route instead of the tunnel.\n\nOn the VPN gateway, identified that a recently updated split-tunnel include list for the \"Remote-Standard\" VPN profile had an incorrect network object reference, resulting in the route push failing for a subset of users assigned to that profile. Corrected the include list by replacing the invalid object with the proper internal network objects and committed the configuration.\n\nAsked the user to disconnect/reconnect the VPN to obtain updated routes. After reconnection, verified the routes were present and DNS resolution for internal zones returned internal addresses. Confirmed user could access internal web applications and file shares. Monitored for 15 minutes to ensure stability and no further route-push errors were logged."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000022",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Confirmed alerts were generated by the endpoint removable media control policy blocking USB mass storage. Reviewed alert telemetry for AST-48219 and validated repeated blocked mount attempts from the same external device via two ports and a USB-C hub. Contacted Jane Doe and instructed to stop connecting the device to prevent additional policy violations and alert flooding.\n\nProvided a compliant alternative: download statements from the vendor portal when available or request the vendor to deliver via approved channel; for interim transfer, use the corporate File Sharing Platform to upload the CSV from a managed device with DLP scanning enabled. Verified the user could access the File Sharing Platform and successfully transferred a test CSV.\n\nImplemented a minor SOC tuning rule to correlate identical blocked USB events (same host + device hardware ID) into a single case within a 30-minute window to reduce alert noise while preserving auditability. Documented user coaching and policy reminder in the ticket. No exception was granted because the device was personal and unencrypted. Monitoring confirmed no further blocked USB events from AST-48219 after user guidance."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000023",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Technician verified issue onsite and reproduced the behavior: badge reader illuminated but not enumerating correctly in Windows. Confirmed Windows pop-up \"USB device not recognized\" and Device Manager entry \"Unknown USB Device (Device Descriptor Request Failed)\".\n\nPerformed isolation steps: tested the same badge reader on a spare workstation where it enumerated correctly, confirming the reader hardware was functional. Tested a known-good badge reader on the affected workstation and observed the same enumeration failure, indicating a workstation-side USB/driver issue.\n\nRemediation: in Device Manager, removed the failed \"Unknown USB Device\" entry and uninstalled all \"USB Root Hub\" and \"Generic USB Hub\" devices (allowing Windows to reinstall on reboot). Disabled USB selective suspend in the active power plan and updated the workstation chipset/USB controller drivers via the standard driver package. After reboot, the badge reader enumerated as a smart card reader device and was visible under \"Smart card readers\". Verified successful badge tap detection on the login screen and confirmed the user could authenticate using the badge.\n\nMonitored for 10 minutes with multiple connect/disconnect cycles; no recurrence observed. User confirmed normal operation before ticket closure."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000024",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Verified the user\u2019s identity using standard Service Desk verification (manager confirmation on file and recent ticket challenge questions). Confirmed the sign-in prompt was tied to a stale authenticator registration on the identity provider. In the admin console for SSO-IDP-PROD, removed the existing MFA device binding for Jane Doe and revoked active sessions/tokens to force a fresh enrollment.\n\nGuided the user to re-register MFA: opened a private browser session, navigated to the security info page, selected \u201cAdd sign-in method,\u201d and enrolled the authenticator app on the new phone by scanning the QR code. Confirmed time sync on the mobile device and completed the test approval prompt. After enrollment, ensured the new authenticator method was set as default and that backup method (SMS) was available per policy.\n\nUser successfully authenticated to the Customer Portal and verified access to Email Service. Advised the user to keep at least one backup method configured and to update security info prior to device replacement when possible. Ticket closed after user confirmation and no further errors observed."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000025",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Validated requester identity and confirmed the requested access level (read-only) aligned with standard role-based access. Checked CRM access control mappings and verified the user was not a member of the baseline group required for Accounts/Opportunities visibility. Added Jane Doe (user ID: jdoe) to the CRM security group \"Sales-ReadOnly\" and ensured group membership synchronized to the application by forcing an on-demand directory sync for the CRM connector.\n\nAfter sync completion, performed a permission check in CRM admin console confirming the user inherited read-only permissions to Accounts, Opportunities, and standard dashboards without edit/export privileges. Asked the user to sign out and back in to refresh the token/claims. User confirmed they can now open Accounts and Opportunities and access the shared dashboard link without errors. Documented the access change in the ticket and closed as permanently solved."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000026",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Verified issue is client-side search/indexing (mail delivery and folder access normal). Confirmed Outlook banner about incomplete results and indexing status stuck. Checked Windows Search service on the endpoint and found it running but Windows Search index reported errors.\n\nPerformed repair steps: 1) Closed Outlook. 2) Restarted Windows Search service and cleared/rebuilt the Windows Search index (Control Panel > Indexing Options > Advanced > Rebuild). 3) Ensured Outlook was included in indexed locations and that \u201cIndex encrypted files\u201d was not blocking content. 4) Ran Microsoft 365 Apps Quick Repair to address potential MAPI/search integration issues. 5) Reopened Outlook and allowed indexing to proceed; confirmed indexing item count began decreasing.\n\nAfter indexing completed sufficiently (reduced to near-zero remaining items), validated Outlook search for multiple known subjects/senders from the last week returned correct results. User confirmed performance returned to normal and search results are accurate across Current Mailbox and specific folders."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000027",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Verified service health by confirming successful access via Outlook on the web and no active service advisories. On the affected device, Outlook repeatedly prompted for credentials and showed \"Need Password\". Checked Windows Credential Manager and found multiple stale entries for Office/Outlook (Generic Credentials) associated with the user profile. Removed the outdated Office/Outlook/ADAL/WAM-related credentials.\n\nClosed Outlook and cleared cached identity tokens by signing out of Office apps, then re-opened Outlook to force a fresh authentication flow. Outlook still failed to maintain a stable connection, so a new Outlook profile was created (Control Panel > Mail > Show Profiles > Add) and set as default. After profile recreation, user signed in using the updated password and completed modern authentication successfully.\n\nOutlook began syncing immediately; mailbox folders, calendar, and free/busy updates resumed. Confirmed send/receive works and that Outbox cleared. Advised user that the OST is a cache and will rebuild automatically; no server-side mail was at risk. User confirmed normal operation for ~15 minutes and no further prompts."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000028",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Facilities inspected the Building B - Floor 5 stairwell side door hardware and found the door was slightly out of alignment, causing intermittent latch/strike binding. During failed reads, the access controller was granting access, but the electric strike could not fully release due to mechanical resistance. We verified the reader was powered and communicating normally, then tested multiple badges and observed that the reader would indicate access granted while the strike did not consistently actuate.\n\nCorrective action: adjusted the door closer tension and realigned the strike plate to eliminate binding; tightened mounting screws and set the strike keeper clearance to manufacturer spec. Cleaned the reader faceplate and reseated the reader-to-wall backplate to ensure stable contact. After adjustments, performed 15 consecutive badge tests with three different badges; all resulted in immediate unlock and audible strike actuation. Confirmed access events in the access control console show consistent \u201cAccess Granted\u201d entries with normal response times. Door now latches and releases smoothly without needing additional force. User notified and asked to monitor for recurrence over the next business day."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000029",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Performed hardware and power diagnostics on LAPTOP-CLIENT-07. Confirmed symptom: battery remained at 0% and system shut down immediately when AC was removed. In BIOS, AC adapter was detected but battery health showed \"Needs attention\" and charge state did not change after 10 minutes on AC. Ran OEM pre-boot diagnostics; battery test returned failure on the battery charge/discharge check.\n\nAttempted corrective steps prior to part replacement: performed EC/power reset (shutdown, removed AC, held power button 30 seconds), reseated USB-C power connection, and updated system BIOS and power management firmware to current approved version. Issue persisted and battery report continued to show full charge capacity at 0 mWh intermittently.\n\nReplaced the internal battery with spare part HW-00678 from Desktop Support stock and verified charging behavior. After replacement, battery immediately began charging and reached 22% within 20 minutes. Verified system remains powered on battery with AC removed, and Windows now reports \"Plugged in, charging\" with normal capacity values. User validated mobility use case and confirmed issue resolved. Old battery tagged and sent to depot for recycling per hardware disposal process."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000030",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Reviewed the integration job failures for \u201cPORTAL-LEAD-INGEST\u201d and reproduced the API insert using a captured payload. The CRM API returned a duplicate value error on the Lead external reference field (configured as an External ID with uniqueness enforced). Investigation of recent configuration history showed a CRM customization deployed earlier in the day that changed the mapping for the portal submission reference: the integration middleware began sending a static placeholder value when the portal reference was missing, causing multiple Lead inserts to collide on the same external ID.\n\nImplemented a permanent fix by updating the middleware mapping to always populate the external reference with the portal\u2019s submission GUID and to reject/alert on missing GUIDs rather than defaulting to a constant. Confirmed the CRM field remains unique as intended. Re-ran the failed queue after correcting the mapping; 27 pending submissions were successfully created as Leads without duplicates. Validated with the requester that newly submitted portal leads now appear in CRM within the expected 1\u20132 minute window.\n\nAdded monitoring: an integration alert triggers if any payload arrives without a submission GUID, and a daily report flags any retries exceeding threshold to prevent silent backlog growth."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000031",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Technician validated the symptom on-site: Windows reported \"0% available (plugged in)\" and battery would not increase while connected to AC. Confirmed the AC adapter output by testing with a known-good USB-C PD charger and a different USB-C cable; behavior was unchanged, reducing likelihood of adapter/cable failure. Inspected USB-C ports for debris and verified the laptop negotiated USB-C Power Delivery (PD) but remained in a non-charging state.\n\nPerformed an EC (embedded controller) reset/power drain procedure per standard hardware guidance: powered down the laptop, disconnected AC and peripherals, held the power button for 30 seconds, then reconnected AC and booted. After the EC reset, charging resumed and the battery percentage began increasing normally. Updated system firmware/BIOS and USB-C/Thunderbolt controller firmware to the current approved version to prevent recurrence. Verified charging on both USB-C ports and confirmed stable PD connection using the docking station. User confirmed normal operation and ability to run on battery power after charging above 10%."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000032",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Reviewed Salesforce debug logs for the affected user and confirmed repeated failures on Opportunity load/update events with \u201cApex CPU time limit exceeded\u201d originating from a custom trigger handler invoked by an after-update path. Identified a recent configuration change in a record-triggered Flow (\u201cOpp_RelatedRollup_Update\u201d) that was being invoked on both create and update and performing multiple SOQL queries inside a loop when Opportunities had large volumes of related child records.\n\nApplied a permanent fix by updating the Flow entry criteria to only run when specific fields change (StageName, Amount, CloseDate) and by refactoring the related rollup logic to use a single aggregated query per transaction (moved to an existing bulkified Apex invocable action). Deployed the update via standard change set to production and validated with test users on previously failing Opportunities.\n\nPost-fix monitoring: Confirmed Opportunity pages load within normal time and edits save successfully. No further CPU limit exceptions observed for the impacted users after deployment."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000033",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Network Operations reviewed the client\u2019s wireless behavior and determined the laptop was intermittently failing to renew DHCP and DNS settings after sleep, causing name resolution failures while still showing as associated to the SSID. Technician collected wireless diagnostics (ipconfig, WLAN report, and Event Viewer) and confirmed repeated DHCP lease renewal failures and DNS client timeouts immediately after resume.\n\nResolution steps performed: (1) Updated the laptop\u2019s wireless adapter driver via the approved driver package, (2) disabled the adapter power-saving feature that allows Windows to turn off the device to save power, (3) cleared and rebuilt the DNS resolver cache and renewed DHCP lease, and (4) validated stable connectivity by running continuous ping to gateway and external IP, then confirming DNS resolution and access to internal resources after multiple sleep/wake cycles.\n\nAfter changes, the device consistently obtained a valid IP/DNS configuration on wake, DNS resolved normally, and the user confirmed Outlook/Teams reconnected without manual Wi\u2011Fi toggling. Ticket resolved as permanent fix with guidance provided to report if symptoms recur."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000034",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Reviewed the reported email in the secure mail gateway console and confirmed it was a credential-harvesting phishing attempt using a Microsoft 365 lookalike page. Extracted and detonated the URL in an isolated analysis environment; the final landing page presented an HTML login form posting credentials to a remote endpoint. Searched message trace for additional recipients and identified two other deliveries; both users were contacted to verify no credentials were entered.\n\nContainment actions: (1) blocked the sender domain and associated sending IP at the email security gateway, (2) added the final landing domain and redirector to the web filtering block list, and (3) submitted the URL and sender indicators to the threat intel feed for future detections. Verified via identity provider logs that Jane Doe had no interactive sign-in events to the suspicious domain and no anomalous sign-ins during the timeframe. As a precaution, advised the user to change password if they had entered any information (user confirmed they did not). Confirmed MFA settings remained enabled and unchanged.\n\nClosed the incident after confirming no compromise, blocks were in place, and user communications completed."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000035",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Confirmed authentication was successful and failure occurred during authorization. Reviewed identity provider sign-in logs for user jdoe and found the SAML assertion did not include the required application role/group claim (expected group: CP_FINANCE_USERS). Compared with a working Finance user and confirmed the missing group was the only material difference.\n\nChecked directory group memberships and found Jane Doe had been removed from CP_FINANCE_USERS during a department role update, and the replacement group CP_FINANCE_VIEWERS was not mapped to the Customer Portal enterprise application. Added the user back to CP_FINANCE_USERS and initiated a directory sync to the identity provider. Updated the Customer Portal app\u2019s group-to-role mapping to include CP_FINANCE_VIEWERS with the \u201cFinance-ReadOnly\u201d role to prevent recurrence for similar role changes.\n\nHad the user sign out completely, close all browser sessions, and reattempt SSO. Access was restored and the user successfully reached the portal landing page and verified invoice search functionality. Documented the required groups and mapping for future onboarding/role changes."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000036",
+    "difficulty": "easy",
+    "ground_truth": {
+      "resolution_notes": "Validated symptom via remote session and confirmed the external monitor was negotiating a low-resolution fallback mode when connected through the USB-C dock. Checked Windows Display Settings and Advanced Display; EDID data appeared inconsistent and the monitor was intermittently enumerating as Generic/Unknown. Guided the user to power-cycle the full video chain to clear stuck link training/EDID cache: shut down laptop, unplug USB-C dock from laptop, disconnect dock power, disconnect DisplayPort cable from dock and monitor, and remove monitor power for 60 seconds. Reconnected in sequence (monitor power on first, then DisplayPort, then dock power, then USB-C to laptop) and booted.\n\nAfter restart, Windows detected the monitor model correctly and offered native 2560x1440 at 60 Hz. Confirmed stable detection through lid close/open and sleep/wake cycles. Updated the dock\u2019s firmware using the approved vendor utility and verified the dock was on the current approved version. Finally, removed the stale \u2018Unknown USB device\u2019 entry from Device Manager (uninstall device) and performed a hardware rescan to ensure clean enumeration. User confirmed normal clarity and stable dual-display operation."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  },
+  {
+    "incident_number": "SINC0000037",
+    "difficulty": "medium",
+    "ground_truth": {
+      "resolution_notes": "Performed scheduled TLS certificate renewal on the external HTTPS listener for the Customer Portal. Verified the new certificate request package provided by Operations: confirmed CN and SAN entries matched the public endpoint, checked validity period, and validated that the private key matched the certificate using modulus comparison. Imported the new server certificate and intermediate CA bundle into the load balancer certificate store on WEB-CLUSTER-01 and updated the HTTPS listener binding to reference the new certificate object.\n\nDuring the approved maintenance window, reloaded the load balancer service to apply the updated binding. Observed a brief interruption to existing sessions (approximately 45 seconds) while the listener reloaded; new connections succeeded immediately after reload. Post-change validation was completed from an external test host: confirmed the endpoint presented the correct certificate, full chain was trusted, and TLS negotiation succeeded. Verified with an SSL check that the intermediate chain was included and no warnings were reported. Monitoring was checked for 30 minutes after completion; no elevated error rates or handshake failures were observed. Maintenance completed successfully with no further action required."
+    },
+    "raw_response": "{\"category\": \"Software\", \"subcategory\": \"Operating System\"}",
+    "parsed_output": {
+      "category": "Software",
+      "subcategory": "Operating System"
+    },
+    "error": null
+  }
+]

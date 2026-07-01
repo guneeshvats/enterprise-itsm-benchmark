@@ -1,0 +1,112 @@
+# ITSM Ticket Triage Benchmark Configuration
+# Aligned with synthetic_incidents_fixed.json dataset
+
+project:
+  name: "ITSM Static Triage Benchmark"
+  version: "1.0.0"
+
+# --- Data Pipeline ---
+data:
+  raw_path: "data/raw/"
+  processed_path: "data/processed/"
+  # Required fields (after normalization: detailed_description → description)
+  required_fields:
+    - "number"
+    - "short_description"
+    - "description"
+    - "category"
+    - "subcategory"
+    - "priority"
+    - "impact"
+    - "urgency"
+    - "assignment_group"
+
+# --- Task Definitions ---
+tasks:
+  categorization:
+    enabled: true
+    input_fields: ["short_description", "description"]
+    output_fields: ["category", "subcategory"]
+    prompt_mode: "zero_shot"
+    few_shot_examples: 3
+    metrics: ["accuracy", "macro_f1", "weighted_f1", "cohens_kappa", "confusion_matrix"]
+    weight_in_composite: 0.30
+
+  priority_assignment:
+    enabled: true
+    input_fields: ["short_description", "description", "impact", "urgency"]
+    output_fields: ["priority"]
+    prompt_mode: "zero_shot"
+    few_shot_examples: 3
+    metrics: ["accuracy", "macro_f1", "weighted_f1", "cohens_kappa", "off_by_one_accuracy", "confusion_matrix"]
+    weight_in_composite: 0.25
+
+  assignment_group_routing:
+    enabled: true
+    input_fields: ["short_description", "description", "category", "subcategory"]
+    output_fields: ["assignment_group"]
+    prompt_mode: "zero_shot"
+    few_shot_examples: 3
+    metrics: ["accuracy", "macro_f1", "weighted_f1", "top_3_accuracy", "confusion_matrix"]
+    weight_in_composite: 0.25
+
+  response_generation:
+    enabled: true
+    input_fields: ["short_description", "description", "category", "subcategory", "priority", "assignment_group"]
+    output_fields: ["generated_response"]
+    reference_field: "resolution_notes"
+    prompt_mode: "zero_shot"
+    few_shot_examples: 2
+    metrics: ["rouge_l", "bertscore", "semantic_similarity"]
+    weight_in_composite: 0.20
+
+# --- Models (AIDE platform) ---
+models:
+  - name: "gpt-5.2"
+    provider: "aide_external"
+    temperature: 0.0
+    max_tokens: 512
+    enabled: true
+
+  - name: "gpt-4.1"
+    provider: "aide_external"
+    temperature: 0.0
+    max_tokens: 512
+    enabled: true
+
+  - name: "claude-3.7-sonnet"
+    provider: "aide_external"
+    temperature: 0.0
+    max_tokens: 512
+    enabled: false
+
+  - name: "gemini-2.5-pro"
+    provider: "aide_external"
+    temperature: 0.0
+    max_tokens: 512
+    enabled: false
+
+  - name: "o3-mini"
+    provider: "aide_external"
+    temperature: 0.0
+    max_tokens: 512
+    enabled: false
+
+# --- Evaluation ---
+evaluation:
+  batch_size: 10
+  max_retries: 3
+  retry_delay_seconds: 5
+  rate_limit_rpm: 60
+  consistency:
+    enabled: true
+    num_runs: 3
+  save_raw_predictions: true
+
+# --- Reporting ---
+reporting:
+  output_dir: "outputs/reports/"
+  formats: ["csv", "json", "html"]
+  include_confusion_matrices: true
+  include_per_category_breakdown: true
+  include_difficulty_breakdown: true
